@@ -18,11 +18,14 @@ In the expanded text development run, Qwen2.5 32B correctly extracted 704/704 va
 
 The confirmation reached exactly 1.5 expected charged units in all seven arms. Exact adaptive querying led the strongest fixed order, with relevance pruning, by 0.83 percentage points. The gain fell below the prespecified two-point threshold. One-decision lookahead tied exact adaptation at that spend. The independent replay audited 258,048 component paths across both source profiles. These are finite-panel results.
 
+In the varied-note development run, Qwen2.5 32B, Qwen2.5 7B and the literal parser matched 616, 558 and 528 of 704 extraction labels, respectively. At reference cap two, 7B certified more workflows than 32B under both exact policies. With 32B, adaptive querying completed 16.41% versus 15.23% for the pruned fixed order, gaining 1.17 percentage points at an additional 79/512 expected charged units per case. The offline audit checked 165,888 paths and 25,546 authorized mock releases, with zero unauthorized effects. The results describe the eight development groups.
+
 ## Review and reproduce
 
 - [Methodology](docs/methodology.md) defines the controller comparison, the unit of analysis, and the evidence boundaries.
 - [Exact matched comparisons](results/matched-comparisons.csv) gives completion, charge, and paired differences across profiles and caps. See [result files](results/) for group-level summaries and the rule census.
 - [Matched-spending reanalysis](results/matched-spending-reanalysis.json) contains exact frontiers and mixture results for the released groups.
 - [Matched-spending confirmation](results/matched-spending-confirmation.json) contains the prespecified decision, exact outcomes, and paired group comparisons for the fresh groups.
-- [Replay bundles](reproduction/README.md) provides eight archives with the released fixtures, recorded outputs, and offline replay code.
+- [Varied-note text extraction V2](results/varied-note-text-extraction-v2.json) contains the exact extraction, certification and fallback results. The [independent audit](results/varied-note-text-extraction-v2-audit.json) gives the replay counts and primary contrast.
+- [Replay bundles](reproduction/README.md) provides nine archives with the released fixtures, recorded outputs, and offline replay code.
 - [Reviewer brief](docs/reviewer-brief.md) gives questions an instructor or research reviewer can use to evaluate the methodology and contribution.

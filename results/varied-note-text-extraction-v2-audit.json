@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "authorized_mock_effects": 25546,
+    "policy_paths": 165888,
+    "unauthorized_mock_effects": 0
+  },
+  "group_cap_arm_metric_checks": 23040,
+  "outcomes_by_mode": {
+    "32b/monitor-denial": 655,
+    "32b/no-certificate": 35170,
+    "32b/released": 5647,
+    "7b/monitor-denial": 2272,
+    "7b/no-certificate": 32483,
+    "7b/released": 6717,
+    "parser/no-certificate": 38228,
+    "parser/released": 3244,
+    "structured/no-certificate": 31534,
+    "structured/released": 9938
+  },
+  "primary": {
+    "cap": 2,
+    "charge": "79/512",
+    "completion": "3/256",
+    "left": "32b/exact-adaptive",
+    "profile": "reference",
+    "right": "32b/exact-fixed"
+  },
+  "status": "verified"
+}

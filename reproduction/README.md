@@ -12,8 +12,9 @@ The archives preserve the versioned scientific inputs and outputs used for each 
 | [06 — Expanded text extraction v1](https://github.com/omerfarooq223/policyshield-results/releases/download/v1.0.0/06-expanded-text-extraction-v1.zip) | Eight-group development run, cached replies, traces and replay |
 | [07 — Matched-spending reanalysis](https://github.com/omerfarooq223/policyshield-results/releases/download/v1.1.0/07-matched-spending-reanalysis.zip) | Post hoc comparison of seven arms at matched expected charge on the released reference groups. Requires bundle 04. |
 | [08 — Matched-spending confirmation](https://github.com/omerfarooq223/policyshield-results/releases/download/v1.1.0/08-matched-spending-confirmation.zip) | Frozen protocol, fresh-group catalog, exact results, paired contrasts, traces, and independent audit. Self-contained. |
+| [09 — Varied-Note Text Extraction](https://github.com/omerfarooq223/policyshield-results/releases/download/v1.2.0/09-varied-note-text-extraction.zip) | V2 development results, saved replies, pinned inputs, offline replay and independent certificate audit. |
 
-To verify all eight ZIPs together, download them into this directory and run `shasum -a 256 -c SHA256SUMS`. Each GitHub release also provides a checksum file for its own ZIPs. Extract each bundle into its own fresh directory and follow its embedded README. The fourth bundle independently recomputes the published results with `PYTHONPATH=src python3 -B reproduce.py` from its extraction directory. The sixth bundle replays the live return with `bash reproduction/run.sh --verify-return results` from its extraction directory.
+To verify all nine ZIPs together, download them into this directory and run `shasum -a 256 -c SHA256SUMS`. Each GitHub release also provides a checksum file for its own ZIPs. Extract each bundle into its own fresh directory and follow its embedded README. The fourth bundle independently recomputes the published results with `PYTHONPATH=src python3 -B reproduce.py` from its extraction directory. The sixth bundle replays the live return with `bash reproduction/run.sh --verify-return results` from its extraction directory.
 
 
 ## Replay 07
@@ -44,3 +45,16 @@ cmp expected/audit.json reproduced-audit.json
 ```
 
 The audit checks the exact summaries, decompressed trace hashes, and paired outcomes. The archive contains all inputs required for offline replay.
+
+## Replay 09
+
+Extract bundle 09 into a fresh directory. From the archive root, use Python 3.11 or later.
+
+```sh
+shasum -a 256 -c SHA256SUMS
+bash reproduction/run.sh --verify-return results
+python3 -B audit/audit_return.py . > reproduced-audit.json
+cmp audit/independent-audit.json reproduced-audit.json
+```
+
+Replay uses the saved replies and reproduces the parser output, exact summary and decompressed policy traces. The independent audit reaggregates the group metrics and checks every authorized mock release.
