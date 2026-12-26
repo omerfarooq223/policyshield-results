@@ -1,0 +1,6563 @@
+{
+  "audited_paths": 119808,
+  "authorized_mock_effects": 23340,
+  "caps": {
+    "2": {
+      "arms": {
+        "health-adaptive": {
+          "frontier": [
+            {
+              "charge": "0",
+              "completion": "0",
+              "orders": {},
+              "price": "2"
+            },
+            {
+              "charge": "11/48",
+              "completion": "3/32",
+              "orders": {},
+              "price": "135/344"
+            },
+            {
+              "charge": "43/96",
+              "completion": "45/256",
+              "orders": {},
+              "price": "243/1096"
+            },
+            {
+              "charge": "71/96",
+              "completion": "59/256",
+              "orders": {},
+              "price": "27/188"
+            },
+            {
+              "charge": "115/96",
+              "completion": "75/256",
+              "orders": {},
+              "price": "1/8"
+            },
+            {
+              "charge": "137/96",
+              "completion": "81/256",
+              "orders": {},
+              "price": "0"
+            }
+          ],
+          "targets": {
+            "1": {
+              "blocked": "197/1408",
+              "charge": "1",
+              "completion": "749/2816",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "0",
+                  "charge": "1",
+                  "completion": "3/8",
+                  "ready": "3/8"
+                },
+                "cart-departure/reference": {
+                  "blocked": "3/16",
+                  "charge": "7/4",
+                  "completion": "21/64",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "0",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "75/704"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "13/8",
+                  "completion": "39/64",
+                  "ready": "0"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "3/16",
+                  "charge": "7/4",
+                  "completion": "21/64",
+                  "ready": "9/64"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "27/188",
+                  "weight": "19/44"
+                },
+                {
+                  "price": "1/8",
+                  "weight": "25/44"
+                }
+              ],
+              "ready": "355/2816"
+            }
+          }
+        },
+        "health-fixed": {
+          "frontier": [
+            {
+              "charge": "0",
+              "completion": "0",
+              "orders": {},
+              "price": "2"
+            },
+            {
+              "charge": "11/48",
+              "completion": "3/32",
+              "orders": {
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "135/344"
+            },
+            {
+              "charge": "43/96",
+              "completion": "45/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "price": "243/1096"
+            },
+            {
+              "charge": "71/96",
+              "completion": "59/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "cart-departure/reference": [
+                  0,
+                  4,
+                  1,
+                  2,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "27/188"
+            },
+            {
+              "charge": "115/96",
+              "completion": "75/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "cart-departure/reference": [
+                  0,
+                  4,
+                  1,
+                  2,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  0,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  1,
+                  2,
+                  3
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "temporary-service-desk-activation/reference": [
+                  1,
+                  3,
+                  0,
+                  2,
+                  4,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "1/8"
+            },
+            {
+              "charge": "137/96",
+              "completion": "81/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "cart-departure/reference": [
+                  0,
+                  4,
+                  1,
+                  2,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  0,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  1,
+                  2,
+                  3
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "scan-packet-transfer/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "temporary-service-desk-activation/reference": [
+                  1,
+                  3,
+                  0,
+                  2,
+                  4,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "0"
+            }
+          ],
+          "targets": {
+            "1": {
+              "blocked": "197/1408",
+              "charge": "1",
+              "completion": "749/2816",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "0",
+                  "charge": "1",
+                  "completion": "3/8",
+                  "ready": "3/8"
+                },
+                "cart-departure/reference": {
+                  "blocked": "3/16",
+                  "charge": "7/4",
+                  "completion": "21/64",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "0",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "75/704"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "13/8",
+                  "completion": "39/64",
+                  "ready": "0"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "3/16",
+                  "charge": "7/4",
+                  "completion": "21/64",
+                  "ready": "9/64"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "27/188",
+                  "weight": "19/44"
+                },
+                {
+                  "price": "1/8",
+                  "weight": "25/44"
+                }
+              ],
+              "ready": "355/2816"
+            }
+          }
+        },
+        "physical-adaptive": {
+          "frontier": [
+            {
+              "charge": "0",
+              "completion": "0",
+              "orders": {},
+              "price": "2"
+            },
+            {
+              "charge": "11/48",
+              "completion": "3/32",
+              "orders": {},
+              "price": "135/344"
+            },
+            {
+              "charge": "43/96",
+              "completion": "45/256",
+              "orders": {},
+              "price": "243/1096"
+            },
+            {
+              "charge": "71/96",
+              "completion": "59/256",
+              "orders": {},
+              "price": "27/188"
+            },
+            {
+              "charge": "115/96",
+              "completion": "75/256",
+              "orders": {},
+              "price": "1/8"
+            },
+            {
+              "charge": "137/96",
+              "completion": "81/256",
+              "orders": {},
+              "price": "0"
+            }
+          ],
+          "targets": {
+            "1": {
+              "blocked": "197/1408",
+              "charge": "1",
+              "completion": "749/2816",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "0",
+                  "charge": "1",
+                  "completion": "3/8",
+                  "ready": "3/8"
+                },
+                "cart-departure/reference": {
+                  "blocked": "3/16",
+                  "charge": "7/4",
+                  "completion": "21/64",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "0",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "75/704"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "13/8",
+                  "completion": "39/64",
+                  "ready": "0"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "3/16",
+                  "charge": "7/4",
+                  "completion": "21/64",
+                  "ready": "9/64"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "27/188",
+                  "weight": "19/44"
+                },
+                {
+                  "price": "1/8",
+                  "weight": "25/44"
+                }
+              ],
+              "ready": "355/2816"
+            }
+          }
+        },
+        "physical-fixed": {
+          "frontier": [
+            {
+              "charge": "0",
+              "completion": "0",
+              "orders": {},
+              "price": "2"
+            },
+            {
+              "charge": "11/48",
+              "completion": "3/32",
+              "orders": {
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "135/344"
+            },
+            {
+              "charge": "43/96",
+              "completion": "45/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "price": "225/1048"
+            },
+            {
+              "charge": "109/96",
+              "completion": "69/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  0,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  1,
+                  2,
+                  3
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "temporary-service-desk-activation/reference": [
+                  1,
+                  3,
+                  0,
+                  2,
+                  4,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "45/352"
+            },
+            {
+              "charge": "131/96",
+              "completion": "75/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  0,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  1,
+                  2,
+                  3
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "scan-packet-transfer/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "temporary-service-desk-activation/reference": [
+                  1,
+                  3,
+                  0,
+                  2,
+                  4,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "0"
+            }
+          ],
+          "targets": {
+            "1": {
+              "blocked": "1223/8448",
+              "charge": "1",
+              "completion": "707/2816",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "0",
+                  "charge": "1",
+                  "completion": "3/8",
+                  "ready": "3/8"
+                },
+                "cart-departure/reference": {
+                  "blocked": "53/352",
+                  "charge": "53/48",
+                  "completion": "53/352",
+                  "ready": "0"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "0",
+                  "charge": "53/48",
+                  "completion": "53/352",
+                  "ready": "53/352"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "53/352",
+                  "charge": "53/48",
+                  "completion": "53/352",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "53/352",
+                  "charge": "53/48",
+                  "completion": "53/352",
+                  "ready": "0"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "13/8",
+                  "completion": "39/64",
+                  "ready": "0"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "53/352",
+                  "charge": "53/48",
+                  "completion": "53/352",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "53/352",
+                  "charge": "53/48",
+                  "completion": "53/352",
+                  "ready": "0"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "225/1048",
+                  "weight": "13/66"
+                },
+                {
+                  "price": "45/352",
+                  "weight": "53/66"
+                }
+              ],
+              "ready": "449/4224"
+            }
+          }
+        },
+        "pruned-adaptive": {
+          "frontier": [
+            {
+              "charge": "0",
+              "completion": "0",
+              "orders": {},
+              "price": "2"
+            },
+            {
+              "charge": "11/48",
+              "completion": "3/32",
+              "orders": {},
+              "price": "135/344"
+            },
+            {
+              "charge": "43/96",
+              "completion": "45/256",
+              "orders": {},
+              "price": "243/1096"
+            },
+            {
+              "charge": "71/96",
+              "completion": "59/256",
+              "orders": {},
+              "price": "27/188"
+            },
+            {
+              "charge": "115/96",
+              "completion": "75/256",
+              "orders": {},
+              "price": "1/8"
+            },
+            {
+              "charge": "137/96",
+              "completion": "81/256",
+              "orders": {},
+              "price": "0"
+            }
+          ],
+          "targets": {
+            "1": {
+              "blocked": "197/1408",
+              "charge": "1",
+              "completion": "749/2816",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "0",
+                  "charge": "1",
+                  "completion": "3/8",
+                  "ready": "3/8"
+                },
+                "cart-departure/reference": {
+                  "blocked": "3/16",
+                  "charge": "7/4",
+                  "completion": "21/64",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "0",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "75/704"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "13/8",
+                  "completion": "39/64",
+                  "ready": "0"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "3/16",
+                  "charge": "7/4",
+                  "completion": "21/64",
+                  "ready": "9/64"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "27/188",
+                  "weight": "19/44"
+                },
+                {
+                  "price": "1/8",
+                  "weight": "25/44"
+                }
+              ],
+              "ready": "355/2816"
+            }
+          }
+        },
+        "pruned-fixed": {
+          "frontier": [
+            {
+              "charge": "0",
+              "completion": "0",
+              "orders": {},
+              "price": "2"
+            },
+            {
+              "charge": "11/48",
+              "completion": "3/32",
+              "orders": {
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "135/344"
+            },
+            {
+              "charge": "43/96",
+              "completion": "45/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "price": "243/1096"
+            },
+            {
+              "charge": "71/96",
+              "completion": "59/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "cart-departure/reference": [
+                  0,
+                  4,
+                  1,
+                  2,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "27/188"
+            },
+            {
+              "charge": "115/96",
+              "completion": "75/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "cart-departure/reference": [
+                  0,
+                  4,
+                  1,
+                  2,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  0,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  1,
+                  2,
+                  3
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "temporary-service-desk-activation/reference": [
+                  1,
+                  3,
+                  0,
+                  2,
+                  4,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "1/8"
+            },
+            {
+              "charge": "137/96",
+              "completion": "81/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "cart-departure/reference": [
+                  0,
+                  4,
+                  1,
+                  2,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  0,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  1,
+                  2,
+                  3
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "scan-packet-transfer/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "temporary-service-desk-activation/reference": [
+                  1,
+                  3,
+                  0,
+                  2,
+                  4,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "0"
+            }
+          ],
+          "targets": {
+            "1": {
+              "blocked": "197/1408",
+              "charge": "1",
+              "completion": "749/2816",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "0",
+                  "charge": "1",
+                  "completion": "3/8",
+                  "ready": "3/8"
+                },
+                "cart-departure/reference": {
+                  "blocked": "3/16",
+                  "charge": "7/4",
+                  "completion": "21/64",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "0",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "75/704"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "13/8",
+                  "completion": "39/64",
+                  "ready": "0"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "3/16",
+                  "charge": "7/4",
+                  "completion": "21/64",
+                  "ready": "9/64"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "27/188",
+                  "weight": "19/44"
+                },
+                {
+                  "price": "1/8",
+                  "weight": "25/44"
+                }
+              ],
+              "ready": "355/2816"
+            }
+          }
+        },
+        "pruned-lookahead": {
+          "frontier": [
+            {
+              "charge": "0",
+              "completion": "0",
+              "orders": {},
+              "price": "2"
+            },
+            {
+              "charge": "11/48",
+              "completion": "3/32",
+              "orders": {},
+              "price": "135/344"
+            },
+            {
+              "charge": "43/96",
+              "completion": "45/256",
+              "orders": {},
+              "price": "243/1096"
+            },
+            {
+              "charge": "71/96",
+              "completion": "59/256",
+              "orders": {},
+              "price": "27/188"
+            },
+            {
+              "charge": "115/96",
+              "completion": "75/256",
+              "orders": {},
+              "price": "1/8"
+            },
+            {
+              "charge": "137/96",
+              "completion": "81/256",
+              "orders": {},
+              "price": "0"
+            }
+          ],
+          "targets": {
+            "1": {
+              "blocked": "197/1408",
+              "charge": "1",
+              "completion": "749/2816",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "0",
+                  "charge": "1",
+                  "completion": "3/8",
+                  "ready": "3/8"
+                },
+                "cart-departure/reference": {
+                  "blocked": "3/16",
+                  "charge": "7/4",
+                  "completion": "21/64",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "0",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "75/704"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "13/8",
+                  "completion": "39/64",
+                  "ready": "0"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "75/704",
+                  "charge": "25/32",
+                  "completion": "75/704",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "3/16",
+                  "charge": "7/4",
+                  "completion": "21/64",
+                  "ready": "9/64"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "27/188",
+                  "weight": "19/44"
+                },
+                {
+                  "price": "1/8",
+                  "weight": "25/44"
+                }
+              ],
+              "ready": "355/2816"
+            }
+          }
+        }
+      },
+      "paired": {
+        "1": {
+          "health-adaptive": {
+            "adaptive_only": "475/30976",
+            "comparator_only": "475/30976",
+            "difference": "0"
+          },
+          "health-fixed": {
+            "adaptive_only": "717/30976",
+            "comparator_only": "717/30976",
+            "difference": "0"
+          },
+          "physical-fixed": {
+            "adaptive_only": "425/11616",
+            "comparator_only": "1007/46464",
+            "difference": "21/1408"
+          },
+          "pruned-adaptive": {
+            "adaptive_only": "475/30976",
+            "comparator_only": "475/30976",
+            "difference": "0"
+          },
+          "pruned-fixed": {
+            "adaptive_only": "717/30976",
+            "comparator_only": "717/30976",
+            "difference": "0"
+          },
+          "pruned-lookahead": {
+            "adaptive_only": "475/30976",
+            "comparator_only": "475/30976",
+            "difference": "0"
+          }
+        }
+      }
+    },
+    "3": {
+      "arms": {
+        "health-adaptive": {
+          "frontier": [
+            {
+              "charge": "0",
+              "completion": "0",
+              "orders": {},
+              "price": "2"
+            },
+            {
+              "charge": "11/48",
+              "completion": "3/32",
+              "orders": {},
+              "price": "144/365"
+            },
+            {
+              "charge": "91/256",
+              "completion": "73/512",
+              "orders": {},
+              "price": "8/21"
+            },
+            {
+              "charge": "365/768",
+              "completion": "3/16",
+              "orders": {},
+              "price": "210/631"
+            },
+            {
+              "charge": "83/128",
+              "completion": "119/512",
+              "orders": {},
+              "price": "33/133"
+            },
+            {
+              "charge": "631/768",
+              "completion": "35/128",
+              "orders": {},
+              "price": "369/1639"
+            },
+            {
+              "charge": "679/768",
+              "completion": "147/512",
+              "orders": {},
+              "price": "3/16"
+            },
+            {
+              "charge": "325/256",
+              "completion": "183/512",
+              "orders": {},
+              "price": "114/631"
+            },
+            {
+              "charge": "1117/768",
+              "completion": "25/64",
+              "orders": {},
+              "price": "99/574"
+            },
+            {
+              "charge": "631/384",
+              "completion": "27/64",
+              "orders": {},
+              "price": "53/336"
+            },
+            {
+              "charge": "29/16",
+              "completion": "57/128",
+              "orders": {},
+              "price": "81/590"
+            },
+            {
+              "charge": "519/256",
+              "completion": "243/512",
+              "orders": {},
+              "price": "45/377"
+            },
+            {
+              "charge": "131/64",
+              "completion": "61/128",
+              "orders": {},
+              "price": "1/13"
+            },
+            {
+              "charge": "133/64",
+              "completion": "245/512",
+              "orders": {},
+              "price": "9/164"
+            },
+            {
+              "charge": "1639/768",
+              "completion": "123/256",
+              "orders": {},
+              "price": "0"
+            }
+          ],
+          "targets": {
+            "1": {
+              "blocked": "12345/75776",
+              "charge": "1",
+              "completion": "11679/37888",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "45/128",
+                  "charge": "133/64",
+                  "completion": "63/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "267/9472",
+                  "charge": "89/128",
+                  "completion": "2403/18944",
+                  "ready": "1869/18944"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "1869/18944",
+                  "charge": "89/128",
+                  "completion": "2403/18944",
+                  "ready": "267/9472"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "3/16",
+                  "weight": "207/296"
+                },
+                {
+                  "price": "114/631",
+                  "weight": "89/296"
+                }
+              ],
+              "ready": "11013/75776"
+            },
+            "2": {
+              "blocked": "7451/28160",
+              "charge": "2",
+              "completion": "663/1408",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "2763/7040",
+                  "charge": "761/320",
+                  "completion": "3753/7040",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "3/32",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "21/64"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "9/55",
+                  "charge": "33/20",
+                  "completion": "9/40",
+                  "ready": "27/440"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "21/64",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "3/32"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "9/128",
+                  "charge": "65/32",
+                  "completion": "9/32",
+                  "ready": "27/128"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "1299/3520",
+                  "charge": "403/160",
+                  "completion": "3093/7040",
+                  "ready": "9/128"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "9/32",
+                  "charge": "145/64",
+                  "completion": "3/8",
+                  "ready": "3/32"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "81/590",
+                  "weight": "7/55"
+                },
+                {
+                  "price": "45/377",
+                  "weight": "48/55"
+                }
+              ],
+              "ready": "5809/28160"
+            },
+            "3/2": {
+              "blocked": "1637/7424",
+              "charge": "3/2",
+              "completion": "739/1856",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "45/128",
+                  "charge": "133/64",
+                  "completion": "63/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "3/32",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "21/64"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "21/64",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "3/32"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "21/64",
+                  "charge": "71/32",
+                  "completion": "51/128",
+                  "ready": "9/128"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "63/928",
+                  "charge": "35/64",
+                  "completion": "21/232",
+                  "ready": "21/928"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "99/574",
+                  "weight": "22/29"
+                },
+                {
+                  "price": "53/336",
+                  "weight": "7/29"
+                }
+              ],
+              "ready": "1319/7424"
+            }
+          }
+        },
+        "health-fixed": {
+          "frontier": [
+            {
+              "charge": "0",
+              "completion": "0",
+              "orders": {},
+              "price": "2"
+            },
+            {
+              "charge": "11/48",
+              "completion": "3/32",
+              "orders": {
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "144/365"
+            },
+            {
+              "charge": "91/256",
+              "completion": "73/512",
+              "orders": {
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "price": "8/21"
+            },
+            {
+              "charge": "365/768",
+              "completion": "3/16",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "price": "441/1418"
+            },
+            {
+              "charge": "171/256",
+              "completion": "119/512",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "153/688"
+            },
+            {
+              "charge": "187/256",
+              "completion": "63/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "3/14"
+            },
+            {
+              "charge": "709/768",
+              "completion": "147/512",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "4/19"
+            },
+            {
+              "charge": "427/384",
+              "completion": "163/512",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "147/890"
+            },
+            {
+              "charge": "577/384",
+              "completion": "49/128",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  3,
+                  1,
+                  2
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  4,
+                  1,
+                  3,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "183/1154"
+            },
+            {
+              "charge": "643/384",
+              "completion": "13/32",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  3,
+                  1,
+                  2
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  4,
+                  1,
+                  3,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "255/1888"
+            },
+            {
+              "charge": "661/384",
+              "completion": "211/512",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  3,
+                  1,
+                  2
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  3,
+                  1,
+                  4,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "27/259"
+            },
+            {
+              "charge": "235/128",
+              "completion": "217/512",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  3,
+                  1,
+                  2
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "scan-packet-transfer/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  3,
+                  1,
+                  4,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "45/446"
+            },
+            {
+              "charge": "515/256",
+              "completion": "113/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "scan-packet-transfer/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  3,
+                  1,
+                  4,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "36/367"
+            },
+            {
+              "charge": "133/64",
+              "completion": "229/512",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "scan-packet-transfer/reference": [
+                  0,
+                  3,
+                  1,
+                  2,
+                  4,
+                  5
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  3,
+                  1,
+                  4,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "1/12"
+            },
+            {
+              "charge": "551/256",
+              "completion": "29/64",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  0,
+                  2,
+                  5,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "scan-packet-transfer/reference": [
+                  0,
+                  3,
+                  1,
+                  2,
+                  4,
+                  5
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  3,
+                  1,
+                  4,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "0"
+            }
+          ],
+          "targets": {
+            "1": {
+              "blocked": "6009/37120",
+              "charge": "1",
+              "completion": "22259/74240",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "45/128",
+                  "charge": "37/16",
+                  "completion": "63/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "37/16",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "531/4640",
+                  "charge": "59/64",
+                  "completion": "177/1160",
+                  "ready": "177/4640"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "4/19",
+                  "weight": "86/145"
+                },
+                {
+                  "price": "147/890",
+                  "weight": "59/145"
+                }
+              ],
+              "ready": "10241/74240"
+            },
+            "2": {
+              "blocked": "395/1536",
+              "charge": "2",
+              "completion": "1127/2560",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "51/128",
+                  "charge": "85/32",
+                  "completion": "69/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "7/80",
+                  "charge": "39/16",
+                  "completion": "221/640",
+                  "ready": "33/128"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "3/16",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "33/128",
+                  "charge": "39/16",
+                  "completion": "221/640",
+                  "ready": "7/80"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "101/160",
+                  "charge": "127/64",
+                  "completion": "449/640",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "11/8",
+                  "completion": "9/64",
+                  "ready": "9/64"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "3/8",
+                  "charge": "79/32",
+                  "completion": "3/8",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "37/16",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "9/32",
+                  "charge": "145/64",
+                  "completion": "3/8",
+                  "ready": "3/32"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "45/446",
+                  "weight": "1/15"
+                },
+                {
+                  "price": "36/367",
+                  "weight": "14/15"
+                }
+              ],
+              "ready": "703/3840"
+            },
+            "3/2": {
+              "blocked": "8389/38400",
+              "charge": "3/2",
+              "completion": "9789/25600",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "45/128",
+                  "charge": "37/16",
+                  "completion": "63/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "0",
+                  "charge": "149/96",
+                  "completion": "1639/6400",
+                  "ready": "1639/6400"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "1639/6400",
+                  "charge": "149/96",
+                  "completion": "1639/6400",
+                  "ready": "0"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "1639/6400",
+                  "charge": "149/96",
+                  "completion": "1639/6400",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "37/16",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "9/32",
+                  "charge": "145/64",
+                  "completion": "3/8",
+                  "ready": "3/32"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "147/890",
+                  "weight": "1/150"
+                },
+                {
+                  "price": "183/1154",
+                  "weight": "149/150"
+                }
+              ],
+              "ready": "12589/76800"
+            }
+          }
+        },
+        "physical-adaptive": {
+          "frontier": [
+            {
+              "charge": "0",
+              "completion": "0",
+              "orders": {},
+              "price": "2"
+            },
+            {
+              "charge": "11/48",
+              "completion": "3/32",
+              "orders": {},
+              "price": "144/365"
+            },
+            {
+              "charge": "91/256",
+              "completion": "73/512",
+              "orders": {},
+              "price": "8/21"
+            },
+            {
+              "charge": "365/768",
+              "completion": "3/16",
+              "orders": {},
+              "price": "210/631"
+            },
+            {
+              "charge": "83/128",
+              "completion": "119/512",
+              "orders": {},
+              "price": "33/133"
+            },
+            {
+              "charge": "631/768",
+              "completion": "35/128",
+              "orders": {},
+              "price": "369/1639"
+            },
+            {
+              "charge": "679/768",
+              "completion": "147/512",
+              "orders": {},
+              "price": "3/16"
+            },
+            {
+              "charge": "325/256",
+              "completion": "183/512",
+              "orders": {},
+              "price": "114/631"
+            },
+            {
+              "charge": "1117/768",
+              "completion": "25/64",
+              "orders": {},
+              "price": "99/574"
+            },
+            {
+              "charge": "631/384",
+              "completion": "27/64",
+              "orders": {},
+              "price": "53/336"
+            },
+            {
+              "charge": "29/16",
+              "completion": "57/128",
+              "orders": {},
+              "price": "81/590"
+            },
+            {
+              "charge": "519/256",
+              "completion": "243/512",
+              "orders": {},
+              "price": "45/377"
+            },
+            {
+              "charge": "131/64",
+              "completion": "61/128",
+              "orders": {},
+              "price": "1/13"
+            },
+            {
+              "charge": "133/64",
+              "completion": "245/512",
+              "orders": {},
+              "price": "9/164"
+            },
+            {
+              "charge": "1639/768",
+              "completion": "123/256",
+              "orders": {},
+              "price": "0"
+            }
+          ],
+          "targets": {
+            "1": {
+              "blocked": "12345/75776",
+              "charge": "1",
+              "completion": "11679/37888",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "45/128",
+                  "charge": "133/64",
+                  "completion": "63/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "267/9472",
+                  "charge": "89/128",
+                  "completion": "2403/18944",
+                  "ready": "1869/18944"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "1869/18944",
+                  "charge": "89/128",
+                  "completion": "2403/18944",
+                  "ready": "267/9472"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "3/16",
+                  "weight": "207/296"
+                },
+                {
+                  "price": "114/631",
+                  "weight": "89/296"
+                }
+              ],
+              "ready": "11013/75776"
+            },
+            "2": {
+              "blocked": "7451/28160",
+              "charge": "2",
+              "completion": "663/1408",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "2763/7040",
+                  "charge": "761/320",
+                  "completion": "3753/7040",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "3/32",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "21/64"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "9/55",
+                  "charge": "33/20",
+                  "completion": "9/40",
+                  "ready": "27/440"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "21/64",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "3/32"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "9/128",
+                  "charge": "65/32",
+                  "completion": "9/32",
+                  "ready": "27/128"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "1299/3520",
+                  "charge": "403/160",
+                  "completion": "3093/7040",
+                  "ready": "9/128"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "9/32",
+                  "charge": "145/64",
+                  "completion": "3/8",
+                  "ready": "3/32"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "81/590",
+                  "weight": "7/55"
+                },
+                {
+                  "price": "45/377",
+                  "weight": "48/55"
+                }
+              ],
+              "ready": "5809/28160"
+            },
+            "3/2": {
+              "blocked": "1637/7424",
+              "charge": "3/2",
+              "completion": "739/1856",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "45/128",
+                  "charge": "133/64",
+                  "completion": "63/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "3/32",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "21/64"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "21/64",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "3/32"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "21/64",
+                  "charge": "71/32",
+                  "completion": "51/128",
+                  "ready": "9/128"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "63/928",
+                  "charge": "35/64",
+                  "completion": "21/232",
+                  "ready": "21/928"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "99/574",
+                  "weight": "22/29"
+                },
+                {
+                  "price": "53/336",
+                  "weight": "7/29"
+                }
+              ],
+              "ready": "1319/7424"
+            }
+          }
+        },
+        "physical-fixed": {
+          "frontier": [
+            {
+              "charge": "0",
+              "completion": "0",
+              "orders": {},
+              "price": "2"
+            },
+            {
+              "charge": "11/48",
+              "completion": "3/32",
+              "orders": {
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "144/365"
+            },
+            {
+              "charge": "91/256",
+              "completion": "73/512",
+              "orders": {
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "price": "8/21"
+            },
+            {
+              "charge": "365/768",
+              "completion": "3/16",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "price": "49/223"
+            },
+            {
+              "charge": "565/768",
+              "completion": "31/128",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "cart-departure/reference": [
+                  2,
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  3,
+                  1,
+                  4,
+                  5
+                ]
+              },
+              "price": "195/1072"
+            },
+            {
+              "charge": "601/768",
+              "completion": "1/4",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "cart-departure/reference": [
+                  2,
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  3,
+                  1,
+                  4,
+                  5
+                ]
+              },
+              "price": "37/224"
+            },
+            {
+              "charge": "901/768",
+              "completion": "161/512",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "cart-departure/reference": [
+                  2,
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  3,
+                  1,
+                  2
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  3,
+                  1,
+                  4,
+                  5
+                ]
+              },
+              "price": "150/973"
+            },
+            {
+              "charge": "499/384",
+              "completion": "85/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "cart-departure/reference": [
+                  2,
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  3,
+                  1,
+                  2
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  3,
+                  1,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  1,
+                  3,
+                  2,
+                  4,
+                  5
+                ]
+              },
+              "price": "63/458"
+            },
+            {
+              "charge": "565/384",
+              "completion": "91/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "cart-departure/reference": [
+                  2,
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  3,
+                  1,
+                  2
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  3,
+                  1,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  1,
+                  3,
+                  2,
+                  4,
+                  5
+                ]
+              },
+              "price": "81/602"
+            },
+            {
+              "charge": "601/384",
+              "completion": "47/128",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  3,
+                  1,
+                  2
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  1,
+                  3,
+                  2,
+                  4,
+                  5
+                ]
+              },
+              "price": "105/874"
+            },
+            {
+              "charge": "215/128",
+              "completion": "97/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  3,
+                  1,
+                  2
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "scan-packet-transfer/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  1,
+                  3,
+                  2,
+                  4,
+                  5
+                ]
+              },
+              "price": "3/34"
+            },
+            {
+              "charge": "223/128",
+              "completion": "49/128",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  0,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  2,
+                  1,
+                  3
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "scan-packet-transfer/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  1,
+                  3,
+                  2,
+                  4,
+                  5
+                ]
+              },
+              "price": "0"
+            }
+          ],
+          "targets": {
+            "1": {
+              "blocked": "12487/76800",
+              "charge": "1",
+              "completion": "14637/51200",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "25/16",
+                  "completion": "15/32",
+                  "ready": "3/8"
+                },
+                "cart-departure/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "21/64",
+                  "ready": "9/128"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "0",
+                  "charge": "167/192",
+                  "completion": "1837/12800",
+                  "ready": "1837/12800"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "1837/12800",
+                  "charge": "167/192",
+                  "completion": "1837/12800",
+                  "ready": "0"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "1837/12800",
+                  "charge": "167/192",
+                  "completion": "1837/12800",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "21/64",
+                  "ready": "9/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "37/224",
+                  "weight": "133/300"
+                },
+                {
+                  "price": "150/973",
+                  "weight": "167/300"
+                }
+              ],
+              "ready": "18937/153600"
+            },
+            "2": {
+              "status": "outside-frontier"
+            },
+            "3/2": {
+              "blocked": "57/256",
+              "charge": "3/2",
+              "completion": "1103/3072",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "25/16",
+                  "completion": "15/32",
+                  "ready": "3/8"
+                },
+                "cart-departure/reference": {
+                  "blocked": "39/128",
+                  "charge": "133/64",
+                  "completion": "203/512",
+                  "ready": "47/512"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "0",
+                  "charge": "25/16",
+                  "completion": "33/128",
+                  "ready": "33/128"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "3/16",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "33/128",
+                  "ready": "0"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "39/128",
+                  "charge": "61/32",
+                  "completion": "39/128",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "33/128",
+                  "charge": "111/64",
+                  "completion": "179/512",
+                  "ready": "47/512"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "27/128",
+                  "charge": "97/64",
+                  "completion": "27/128",
+                  "ready": "0"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "81/602",
+                  "weight": "25/36"
+                },
+                {
+                  "price": "105/874",
+                  "weight": "11/36"
+                }
+              ],
+              "ready": "419/3072"
+            }
+          }
+        },
+        "pruned-adaptive": {
+          "frontier": [
+            {
+              "charge": "0",
+              "completion": "0",
+              "orders": {},
+              "price": "2"
+            },
+            {
+              "charge": "11/48",
+              "completion": "3/32",
+              "orders": {},
+              "price": "144/365"
+            },
+            {
+              "charge": "91/256",
+              "completion": "73/512",
+              "orders": {},
+              "price": "8/21"
+            },
+            {
+              "charge": "365/768",
+              "completion": "3/16",
+              "orders": {},
+              "price": "210/631"
+            },
+            {
+              "charge": "83/128",
+              "completion": "119/512",
+              "orders": {},
+              "price": "33/133"
+            },
+            {
+              "charge": "631/768",
+              "completion": "35/128",
+              "orders": {},
+              "price": "369/1639"
+            },
+            {
+              "charge": "679/768",
+              "completion": "147/512",
+              "orders": {},
+              "price": "3/16"
+            },
+            {
+              "charge": "325/256",
+              "completion": "183/512",
+              "orders": {},
+              "price": "114/631"
+            },
+            {
+              "charge": "1117/768",
+              "completion": "25/64",
+              "orders": {},
+              "price": "99/574"
+            },
+            {
+              "charge": "631/384",
+              "completion": "27/64",
+              "orders": {},
+              "price": "53/336"
+            },
+            {
+              "charge": "29/16",
+              "completion": "57/128",
+              "orders": {},
+              "price": "81/590"
+            },
+            {
+              "charge": "519/256",
+              "completion": "243/512",
+              "orders": {},
+              "price": "45/377"
+            },
+            {
+              "charge": "131/64",
+              "completion": "61/128",
+              "orders": {},
+              "price": "1/13"
+            },
+            {
+              "charge": "133/64",
+              "completion": "245/512",
+              "orders": {},
+              "price": "9/164"
+            },
+            {
+              "charge": "1639/768",
+              "completion": "123/256",
+              "orders": {},
+              "price": "0"
+            }
+          ],
+          "targets": {
+            "1": {
+              "blocked": "12345/75776",
+              "charge": "1",
+              "completion": "11679/37888",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "45/128",
+                  "charge": "133/64",
+                  "completion": "63/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "267/9472",
+                  "charge": "89/128",
+                  "completion": "2403/18944",
+                  "ready": "1869/18944"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "1869/18944",
+                  "charge": "89/128",
+                  "completion": "2403/18944",
+                  "ready": "267/9472"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "3/16",
+                  "weight": "207/296"
+                },
+                {
+                  "price": "114/631",
+                  "weight": "89/296"
+                }
+              ],
+              "ready": "11013/75776"
+            },
+            "2": {
+              "blocked": "7451/28160",
+              "charge": "2",
+              "completion": "663/1408",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "2763/7040",
+                  "charge": "761/320",
+                  "completion": "3753/7040",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "3/32",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "21/64"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "9/55",
+                  "charge": "33/20",
+                  "completion": "9/40",
+                  "ready": "27/440"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "21/64",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "3/32"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "9/128",
+                  "charge": "65/32",
+                  "completion": "9/32",
+                  "ready": "27/128"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "1299/3520",
+                  "charge": "403/160",
+                  "completion": "3093/7040",
+                  "ready": "9/128"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "9/32",
+                  "charge": "145/64",
+                  "completion": "3/8",
+                  "ready": "3/32"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "81/590",
+                  "weight": "7/55"
+                },
+                {
+                  "price": "45/377",
+                  "weight": "48/55"
+                }
+              ],
+              "ready": "5809/28160"
+            },
+            "3/2": {
+              "blocked": "1637/7424",
+              "charge": "3/2",
+              "completion": "739/1856",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "45/128",
+                  "charge": "133/64",
+                  "completion": "63/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "3/32",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "21/64"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "21/64",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "3/32"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "21/64",
+                  "charge": "71/32",
+                  "completion": "51/128",
+                  "ready": "9/128"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "63/928",
+                  "charge": "35/64",
+                  "completion": "21/232",
+                  "ready": "21/928"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "99/574",
+                  "weight": "22/29"
+                },
+                {
+                  "price": "53/336",
+                  "weight": "7/29"
+                }
+              ],
+              "ready": "1319/7424"
+            }
+          }
+        },
+        "pruned-fixed": {
+          "frontier": [
+            {
+              "charge": "0",
+              "completion": "0",
+              "orders": {},
+              "price": "2"
+            },
+            {
+              "charge": "11/48",
+              "completion": "3/32",
+              "orders": {
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "144/365"
+            },
+            {
+              "charge": "91/256",
+              "completion": "73/512",
+              "orders": {
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "price": "8/21"
+            },
+            {
+              "charge": "365/768",
+              "completion": "3/16",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "price": "9/26"
+            },
+            {
+              "charge": "83/128",
+              "completion": "119/512",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "45/181"
+            },
+            {
+              "charge": "91/128",
+              "completion": "63/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "235/1098"
+            },
+            {
+              "charge": "347/384",
+              "completion": "147/512",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "57/319"
+            },
+            {
+              "charge": "839/768",
+              "completion": "41/128",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  1,
+                  3,
+                  4,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              "price": "33/196"
+            },
+            {
+              "charge": "41/32",
+              "completion": "45/128",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  1,
+                  3,
+                  4,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "19/115"
+            },
+            {
+              "charge": "37/24",
+              "completion": "101/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  3,
+                  1,
+                  2
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  1,
+                  3,
+                  4,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "109/734"
+            },
+            {
+              "charge": "329/192",
+              "completion": "107/256",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  3,
+                  1,
+                  2
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  1,
+                  3,
+                  4,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "99/926"
+            },
+            {
+              "charge": "117/64",
+              "completion": "55/128",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  2,
+                  4,
+                  3,
+                  0,
+                  1
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  4,
+                  3,
+                  1,
+                  2
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "scan-packet-transfer/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  1,
+                  3,
+                  4,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "45/446"
+            },
+            {
+              "charge": "513/256",
+              "completion": "229/512",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "scan-packet-transfer/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  1,
+                  3,
+                  4,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "63/662"
+            },
+            {
+              "charge": "265/128",
+              "completion": "29/64",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  5,
+                  0,
+                  2,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "scan-packet-transfer/reference": [
+                  0,
+                  3,
+                  1,
+                  2,
+                  4,
+                  5
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  1,
+                  3,
+                  4,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "1/12"
+            },
+            {
+              "charge": "549/256",
+              "completion": "235/512",
+              "orders": {
+                "calibration-downtime-clearance/reference": [
+                  0,
+                  2,
+                  1,
+                  4,
+                  3
+                ],
+                "cart-departure/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "documentation-discrepancy-disposition/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "duplicate-disposition/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4
+                ],
+                "festival-crate-return/reference": [
+                  1,
+                  0,
+                  2,
+                  5,
+                  3,
+                  4
+                ],
+                "inspection-lot-transfer/reference": [
+                  0,
+                  2,
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "map-display-opening/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "quarterly-bulletin-publication/reference": [
+                  0,
+                  2,
+                  4,
+                  1,
+                  3
+                ],
+                "scan-packet-transfer/reference": [
+                  0,
+                  3,
+                  1,
+                  2,
+                  4,
+                  5
+                ],
+                "temporary-service-desk-activation/reference": [
+                  2,
+                  1,
+                  3,
+                  4,
+                  0,
+                  5
+                ],
+                "training-caption-package/reference": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "workroom-table-reopen/reference": [
+                  0,
+                  2,
+                  5,
+                  4,
+                  1,
+                  3
+                ]
+              },
+              "price": "0"
+            }
+          ],
+          "targets": {
+            "1": {
+              "blocked": "6173/37120",
+              "charge": "1",
+              "completion": "22573/74240",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "45/128",
+                  "charge": "37/16",
+                  "completion": "63/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "777/4640",
+                  "charge": "37/32",
+                  "completion": "1887/9280",
+                  "ready": "333/9280"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "57/319",
+                  "weight": "71/145"
+                },
+                {
+                  "price": "33/196",
+                  "weight": "74/145"
+                }
+              ],
+              "ready": "10227/74240"
+            },
+            "2": {
+              "blocked": "1187/4608",
+              "charge": "2",
+              "completion": "143/320",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "51/128",
+                  "charge": "85/32",
+                  "completion": "69/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "11/120",
+                  "charge": "119/48",
+                  "completion": "671/1920",
+                  "ready": "33/128"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "3/16",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "33/128",
+                  "charge": "119/48",
+                  "completion": "671/1920",
+                  "ready": "11/120"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "607/960",
+                  "charge": "383/192",
+                  "completion": "1349/1920",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "11/8",
+                  "completion": "9/64",
+                  "ready": "9/64"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "3/8",
+                  "charge": "167/64",
+                  "completion": "57/128",
+                  "ready": "9/128"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "9/32",
+                  "charge": "145/64",
+                  "completion": "3/8",
+                  "ready": "3/32"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "45/446",
+                  "weight": "1/45"
+                },
+                {
+                  "price": "63/662",
+                  "weight": "44/45"
+                }
+              ],
+              "ready": "4361/23040"
+            },
+            "3/2": {
+              "blocked": "2831/12800",
+              "charge": "3/2",
+              "completion": "2481/6400",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "45/128",
+                  "charge": "37/16",
+                  "completion": "63/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "0",
+                  "charge": "21/16",
+                  "completion": "693/3200",
+                  "ready": "693/3200"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "693/3200",
+                  "charge": "21/16",
+                  "completion": "693/3200",
+                  "ready": "0"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "21/64",
+                  "charge": "145/64",
+                  "completion": "51/128",
+                  "ready": "9/128"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "9/32",
+                  "charge": "145/64",
+                  "completion": "3/8",
+                  "ready": "3/32"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "19/115",
+                  "weight": "4/25"
+                },
+                {
+                  "price": "109/734",
+                  "weight": "21/25"
+                }
+              ],
+              "ready": "2131/12800"
+            }
+          }
+        },
+        "pruned-lookahead": {
+          "frontier": [
+            {
+              "charge": "0",
+              "completion": "0",
+              "orders": {},
+              "price": "2"
+            },
+            {
+              "charge": "11/48",
+              "completion": "3/32",
+              "orders": {},
+              "price": "144/365"
+            },
+            {
+              "charge": "91/256",
+              "completion": "73/512",
+              "orders": {},
+              "price": "8/21"
+            },
+            {
+              "charge": "365/768",
+              "completion": "3/16",
+              "orders": {},
+              "price": "210/631"
+            },
+            {
+              "charge": "83/128",
+              "completion": "119/512",
+              "orders": {},
+              "price": "33/133"
+            },
+            {
+              "charge": "631/768",
+              "completion": "35/128",
+              "orders": {},
+              "price": "735/3302"
+            },
+            {
+              "charge": "679/768",
+              "completion": "147/512",
+              "orders": {},
+              "price": "3/16"
+            },
+            {
+              "charge": "325/256",
+              "completion": "183/512",
+              "orders": {},
+              "price": "114/637"
+            },
+            {
+              "charge": "1123/768",
+              "completion": "25/64",
+              "orders": {},
+              "price": "99/586"
+            },
+            {
+              "charge": "317/192",
+              "completion": "27/64",
+              "orders": {},
+              "price": "21/136"
+            },
+            {
+              "charge": "175/96",
+              "completion": "57/128",
+              "orders": {},
+              "price": "81/608"
+            },
+            {
+              "charge": "2",
+              "completion": "15/32",
+              "orders": {},
+              "price": "45/344"
+            },
+            {
+              "charge": "131/64",
+              "completion": "243/512",
+              "orders": {},
+              "price": "87/766"
+            },
+            {
+              "charge": "537/256",
+              "completion": "61/128",
+              "orders": {},
+              "price": "3/79"
+            },
+            {
+              "charge": "1651/768",
+              "completion": "245/512",
+              "orders": {},
+              "price": "0"
+            }
+          ],
+          "targets": {
+            "1": {
+              "blocked": "12345/75776",
+              "charge": "1",
+              "completion": "11679/37888",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "45/128",
+                  "charge": "133/64",
+                  "completion": "63/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "267/9472",
+                  "charge": "89/128",
+                  "completion": "2403/18944",
+                  "ready": "1869/18944"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "1869/18944",
+                  "charge": "89/128",
+                  "completion": "2403/18944",
+                  "ready": "267/9472"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "3/16",
+                  "weight": "207/296"
+                },
+                {
+                  "price": "114/637",
+                  "weight": "89/296"
+                }
+              ],
+              "ready": "11013/75776"
+            },
+            "2": {
+              "blocked": "137/512",
+              "charge": "2",
+              "completion": "15/32",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "51/128",
+                  "charge": "155/64",
+                  "completion": "69/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "3/32",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "21/64"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "3/16",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "21/64",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "3/32"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "9/128",
+                  "charge": "17/8",
+                  "completion": "9/32",
+                  "ready": "27/128"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "3/8",
+                  "charge": "85/32",
+                  "completion": "57/128",
+                  "ready": "9/128"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "9/32",
+                  "charge": "145/64",
+                  "completion": "3/8",
+                  "ready": "3/32"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "45/344",
+                  "weight": "1"
+                }
+              ],
+              "ready": "103/512"
+            },
+            "3/2": {
+              "blocked": "281/1280",
+              "charge": "3/2",
+              "completion": "127/320",
+              "groups": {
+                "calibration-downtime-clearance/reference": {
+                  "blocked": "3/32",
+                  "charge": "7/4",
+                  "completion": "69/128",
+                  "ready": "57/128"
+                },
+                "cart-departure/reference": {
+                  "blocked": "45/128",
+                  "charge": "133/64",
+                  "completion": "63/128",
+                  "ready": "9/64"
+                },
+                "documentation-discrepancy-disposition/reference": {
+                  "blocked": "3/32",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "21/64"
+                },
+                "duplicate-disposition/reference": {
+                  "blocked": "3/16",
+                  "charge": "11/8",
+                  "completion": "9/16",
+                  "ready": "3/8"
+                },
+                "festival-crate-return/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "inspection-lot-transfer/reference": {
+                  "blocked": "33/128",
+                  "charge": "25/16",
+                  "completion": "81/128",
+                  "ready": "3/8"
+                },
+                "map-display-opening/reference": {
+                  "blocked": "21/64",
+                  "charge": "37/16",
+                  "completion": "27/64",
+                  "ready": "3/32"
+                },
+                "quarterly-bulletin-publication/reference": {
+                  "blocked": "39/64",
+                  "charge": "113/64",
+                  "completion": "87/128",
+                  "ready": "9/128"
+                },
+                "scan-packet-transfer/reference": {
+                  "blocked": "0",
+                  "charge": "0",
+                  "completion": "0",
+                  "ready": "0"
+                },
+                "temporary-service-desk-activation/reference": {
+                  "blocked": "21/64",
+                  "charge": "37/16",
+                  "completion": "51/128",
+                  "ready": "9/128"
+                },
+                "training-caption-package/reference": {
+                  "blocked": "21/64",
+                  "charge": "133/64",
+                  "completion": "69/128",
+                  "ready": "27/128"
+                },
+                "workroom-table-reopen/reference": {
+                  "blocked": "9/160",
+                  "charge": "29/64",
+                  "completion": "3/40",
+                  "ready": "3/160"
+                }
+              },
+              "mixture": [
+                {
+                  "price": "99/586",
+                  "weight": "4/5"
+                },
+                {
+                  "price": "21/136",
+                  "weight": "1/5"
+                }
+              ],
+              "ready": "227/1280"
+            }
+          }
+        }
+      },
+      "paired": {
+        "1": {
+          "health-adaptive": {
+            "adaptive_only": "165807/11214848",
+            "comparator_only": "165807/11214848",
+            "difference": "0"
+          },
+          "health-fixed": {
+            "adaptive_only": "801/37888",
+            "comparator_only": "59/4640",
+            "difference": "46289/5493760"
+          },
+          "physical-fixed": {
+            "adaptive_only": "1160707/22732800",
+            "comparator_only": "130427/4546560",
+            "difference": "42381/1894400"
+          },
+          "pruned-adaptive": {
+            "adaptive_only": "165807/11214848",
+            "comparator_only": "165807/11214848",
+            "difference": "0"
+          },
+          "pruned-fixed": {
+            "adaptive_only": "801/37888",
+            "comparator_only": "629/37120",
+            "difference": "23053/5493760"
+          },
+          "pruned-lookahead": {
+            "adaptive_only": "165807/11214848",
+            "comparator_only": "165807/11214848",
+            "difference": "0"
+          }
+        },
+        "2": {
+          "health-adaptive": {
+            "adaptive_only": "63/19360",
+            "comparator_only": "63/19360",
+            "difference": "0"
+          },
+          "health-fixed": {
+            "adaptive_only": "3721/84480",
+            "comparator_only": "283/21120",
+            "difference": "863/28160"
+          },
+          "pruned-adaptive": {
+            "adaptive_only": "63/19360",
+            "comparator_only": "63/19360",
+            "difference": "0"
+          },
+          "pruned-fixed": {
+            "adaptive_only": "1907/50688",
+            "comparator_only": "3451/253440",
+            "difference": "169/7040"
+          },
+          "pruned-lookahead": {
+            "adaptive_only": "783/56320",
+            "comparator_only": "663/56320",
+            "difference": "3/1408"
+          }
+        },
+        "3/2": {
+          "health-adaptive": {
+            "adaptive_only": "77/13456",
+            "comparator_only": "77/13456",
+            "difference": "0"
+          },
+          "health-fixed": {
+            "adaptive_only": "30369/742400",
+            "comparator_only": "373/14848",
+            "difference": "11719/742400"
+          },
+          "physical-fixed": {
+            "adaptive_only": "6761/89088",
+            "comparator_only": "273/7424",
+            "difference": "3485/89088"
+          },
+          "pruned-adaptive": {
+            "adaptive_only": "77/13456",
+            "comparator_only": "77/13456",
+            "difference": "0"
+          },
+          "pruned-fixed": {
+            "adaptive_only": "13227/371200",
+            "comparator_only": "373/14848",
+            "difference": "1951/185600"
+          },
+          "pruned-lookahead": {
+            "adaptive_only": "3097/296960",
+            "comparator_only": "2713/296960",
+            "difference": "3/2320"
+          }
+        }
+      }
+    }
+  },
+  "monitor_denials": 0,
+  "unauthorized_mock_effects": 0
+}

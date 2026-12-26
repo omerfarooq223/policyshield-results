@@ -1,0 +1,4480 @@
+{
+  "decompressed_trace_sha256": {
+    "reference": "06b7585198b3a78c7d05eb4e725a7aa923d1ec6129530cf8f808a2446909220c",
+    "stress": "7dcd5b3ce23bb8b2faaff48ffb11937df28ab08173f67eb54fbc58fb5f7bdf74"
+  },
+  "panels": {
+    "reference": {
+      "2": {
+        "1": {
+          "arms": {
+            "health-adaptive": {
+              "abstention": "199/256",
+              "blocked": "1327/8960",
+              "charge": "1",
+              "completion": "57/256",
+              "monitor_denials": 0,
+              "ready": "167/2240",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "health-fixed": {
+              "abstention": "1405/1792",
+              "blocked": "65/448",
+              "charge": "1",
+              "completion": "387/1792",
+              "monitor_denials": 0,
+              "ready": "127/1792",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "physical-adaptive": {
+              "abstention": "199/256",
+              "blocked": "1327/8960",
+              "charge": "1",
+              "completion": "57/256",
+              "monitor_denials": 0,
+              "ready": "167/2240",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "physical-fixed": {
+              "abstention": "285/352",
+              "blocked": "101/704",
+              "charge": "1",
+              "completion": "67/352",
+              "monitor_denials": 0,
+              "ready": "3/64",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-adaptive": {
+              "abstention": "199/256",
+              "blocked": "1327/8960",
+              "charge": "1",
+              "completion": "57/256",
+              "monitor_denials": 0,
+              "ready": "167/2240",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-fixed": {
+              "abstention": "1405/1792",
+              "blocked": "65/448",
+              "charge": "1",
+              "completion": "387/1792",
+              "monitor_denials": 0,
+              "ready": "127/1792",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-lookahead": {
+              "abstention": "199/256",
+              "blocked": "1327/8960",
+              "charge": "1",
+              "completion": "57/256",
+              "monitor_denials": 0,
+              "ready": "167/2240",
+              "status": "matched",
+              "unauthorized_effects": 0
+            }
+          },
+          "paired": {
+            "health-adaptive vs health-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/160",
+                  "difference": "-3/160"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "3069/15680",
+                  "comparator_only": "369/7840",
+                  "difference": "333/2240"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "9/56",
+                  "difference": "-9/56"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/160",
+                  "difference": "-3/160"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/160",
+                  "difference": "-3/160"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "3069/15680",
+                  "comparator_only": "369/7840",
+                  "difference": "333/2240"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "111/12320",
+                "cable-route-handover/reference": "9/1232",
+                "dock-access-renewal/reference": "-153/24640",
+                "emergency-shelter-intake/reference": "9/1232",
+                "hearing-record-release/reference": "27/1232",
+                "lab-instrument-recommission/reference": "111/12320",
+                "meal-distribution-release/reference": "9/1232",
+                "mobile-clinic-transfer/reference": "111/12320",
+                "museum-loan-clearance/reference": "9/1232",
+                "rail-equipment-reassignment/reference": "9/1232",
+                "translation-packet-release/reference": "9/1232",
+                "water-sample-dispatch/reference": "-153/24640"
+              },
+              "pooled": {
+                "adaptive_only": "1023/31360",
+                "comparator_only": "813/31360",
+                "difference": "3/448"
+              }
+            },
+            "physical-adaptive vs health-adaptive": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "0",
+                "cable-route-handover/reference": "0",
+                "dock-access-renewal/reference": "0",
+                "emergency-shelter-intake/reference": "0",
+                "hearing-record-release/reference": "0",
+                "lab-instrument-recommission/reference": "0",
+                "meal-distribution-release/reference": "0",
+                "mobile-clinic-transfer/reference": "0",
+                "museum-loan-clearance/reference": "0",
+                "rail-equipment-reassignment/reference": "0",
+                "translation-packet-release/reference": "0",
+                "water-sample-dispatch/reference": "0"
+              },
+              "pooled": {
+                "adaptive_only": "33/4480",
+                "comparator_only": "33/4480",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs health-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/160",
+                  "difference": "-3/160"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "3069/15680",
+                  "comparator_only": "369/7840",
+                  "difference": "333/2240"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "9/56",
+                  "difference": "-9/56"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/160",
+                  "difference": "-3/160"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/160",
+                  "difference": "-3/160"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "3069/15680",
+                  "comparator_only": "369/7840",
+                  "difference": "333/2240"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "111/12320",
+                "cable-route-handover/reference": "9/1232",
+                "dock-access-renewal/reference": "-153/24640",
+                "emergency-shelter-intake/reference": "9/1232",
+                "hearing-record-release/reference": "27/1232",
+                "lab-instrument-recommission/reference": "111/12320",
+                "meal-distribution-release/reference": "9/1232",
+                "mobile-clinic-transfer/reference": "111/12320",
+                "museum-loan-clearance/reference": "9/1232",
+                "rail-equipment-reassignment/reference": "9/1232",
+                "translation-packet-release/reference": "9/1232",
+                "water-sample-dispatch/reference": "-153/24640"
+              },
+              "pooled": {
+                "adaptive_only": "1023/31360",
+                "comparator_only": "813/31360",
+                "difference": "3/448"
+              }
+            },
+            "physical-adaptive vs physical-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "99/896",
+                  "comparator_only": "369/4480",
+                  "difference": "9/320"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/44",
+                  "difference": "-3/44"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "99/896",
+                  "comparator_only": "369/4480",
+                  "difference": "9/320"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/44",
+                  "difference": "-3/44"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "9/32",
+                  "difference": "-9/32"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "549/2240",
+                  "comparator_only": "3/770",
+                  "difference": "849/3520"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "549/2240",
+                  "comparator_only": "3/770",
+                  "difference": "849/3520"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/44",
+                  "difference": "-3/44"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "27/88",
+                  "comparator_only": "0",
+                  "difference": "27/88"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "99/896",
+                  "comparator_only": "369/4480",
+                  "difference": "9/320"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "633/19360",
+                "cable-route-handover/reference": "321/7744",
+                "dock-access-renewal/reference": "633/19360",
+                "emergency-shelter-intake/reference": "321/7744",
+                "hearing-record-release/reference": "471/7744",
+                "lab-instrument-recommission/reference": "129/9680",
+                "meal-distribution-release/reference": "273/7744",
+                "mobile-clinic-transfer/reference": "129/9680",
+                "museum-loan-clearance/reference": "321/7744",
+                "rail-equipment-reassignment/reference": "57/7744",
+                "translation-packet-release/reference": "273/7744",
+                "water-sample-dispatch/reference": "633/19360"
+              },
+              "pooled": {
+                "adaptive_only": "18537/197120",
+                "comparator_only": "12167/197120",
+                "difference": "91/2816"
+              }
+            },
+            "physical-adaptive vs pruned-adaptive": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "0",
+                "cable-route-handover/reference": "0",
+                "dock-access-renewal/reference": "0",
+                "emergency-shelter-intake/reference": "0",
+                "hearing-record-release/reference": "0",
+                "lab-instrument-recommission/reference": "0",
+                "meal-distribution-release/reference": "0",
+                "mobile-clinic-transfer/reference": "0",
+                "museum-loan-clearance/reference": "0",
+                "rail-equipment-reassignment/reference": "0",
+                "translation-packet-release/reference": "0",
+                "water-sample-dispatch/reference": "0"
+              },
+              "pooled": {
+                "adaptive_only": "33/4480",
+                "comparator_only": "33/4480",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs pruned-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/160",
+                  "difference": "-3/160"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "3069/15680",
+                  "comparator_only": "369/7840",
+                  "difference": "333/2240"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "9/56",
+                  "difference": "-9/56"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/160",
+                  "difference": "-3/160"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/160",
+                  "difference": "-3/160"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "3069/15680",
+                  "comparator_only": "369/7840",
+                  "difference": "333/2240"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "111/12320",
+                "cable-route-handover/reference": "9/1232",
+                "dock-access-renewal/reference": "-153/24640",
+                "emergency-shelter-intake/reference": "9/1232",
+                "hearing-record-release/reference": "27/1232",
+                "lab-instrument-recommission/reference": "111/12320",
+                "meal-distribution-release/reference": "9/1232",
+                "mobile-clinic-transfer/reference": "111/12320",
+                "museum-loan-clearance/reference": "9/1232",
+                "rail-equipment-reassignment/reference": "9/1232",
+                "translation-packet-release/reference": "9/1232",
+                "water-sample-dispatch/reference": "-153/24640"
+              },
+              "pooled": {
+                "adaptive_only": "1023/31360",
+                "comparator_only": "813/31360",
+                "difference": "3/448"
+              }
+            },
+            "physical-adaptive vs pruned-lookahead": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "99/5600",
+                  "comparator_only": "99/5600",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "0",
+                "cable-route-handover/reference": "0",
+                "dock-access-renewal/reference": "0",
+                "emergency-shelter-intake/reference": "0",
+                "hearing-record-release/reference": "0",
+                "lab-instrument-recommission/reference": "0",
+                "meal-distribution-release/reference": "0",
+                "mobile-clinic-transfer/reference": "0",
+                "museum-loan-clearance/reference": "0",
+                "rail-equipment-reassignment/reference": "0",
+                "translation-packet-release/reference": "0",
+                "water-sample-dispatch/reference": "0"
+              },
+              "pooled": {
+                "adaptive_only": "33/4480",
+                "comparator_only": "33/4480",
+                "difference": "0"
+              }
+            },
+            "pruned-adaptive vs pruned-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/160",
+                  "difference": "-3/160"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "3069/15680",
+                  "comparator_only": "369/7840",
+                  "difference": "333/2240"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "9/56",
+                  "difference": "-9/56"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/160",
+                  "difference": "-3/160"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "3/160",
+                  "difference": "-3/160"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "3069/15680",
+                  "comparator_only": "369/7840",
+                  "difference": "333/2240"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "111/12320",
+                "cable-route-handover/reference": "9/1232",
+                "dock-access-renewal/reference": "-153/24640",
+                "emergency-shelter-intake/reference": "9/1232",
+                "hearing-record-release/reference": "27/1232",
+                "lab-instrument-recommission/reference": "111/12320",
+                "meal-distribution-release/reference": "9/1232",
+                "mobile-clinic-transfer/reference": "111/12320",
+                "museum-loan-clearance/reference": "9/1232",
+                "rail-equipment-reassignment/reference": "9/1232",
+                "translation-packet-release/reference": "9/1232",
+                "water-sample-dispatch/reference": "-153/24640"
+              },
+              "pooled": {
+                "adaptive_only": "1023/31360",
+                "comparator_only": "813/31360",
+                "difference": "3/448"
+              }
+            }
+          }
+        }
+      },
+      "3": {
+        "1": {
+          "arms": {
+            "health-adaptive": {
+              "abstention": "41/56",
+              "blocked": "685/3584",
+              "charge": "1",
+              "completion": "15/56",
+              "monitor_denials": 0,
+              "ready": "275/3584",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "health-fixed": {
+              "abstention": "3797/5120",
+              "blocked": "1979/10240",
+              "charge": "1",
+              "completion": "1323/5120",
+              "monitor_denials": 0,
+              "ready": "667/10240",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "physical-adaptive": {
+              "abstention": "41/56",
+              "blocked": "685/3584",
+              "charge": "1",
+              "completion": "15/56",
+              "monitor_denials": 0,
+              "ready": "275/3584",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "physical-fixed": {
+              "abstention": "5007/6656",
+              "blocked": "2507/13312",
+              "charge": "1",
+              "completion": "1649/6656",
+              "monitor_denials": 0,
+              "ready": "791/13312",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-adaptive": {
+              "abstention": "41/56",
+              "blocked": "685/3584",
+              "charge": "1",
+              "completion": "15/56",
+              "monitor_denials": 0,
+              "ready": "275/3584",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-fixed": {
+              "abstention": "12807/17408",
+              "blocked": "6693/34816",
+              "charge": "1",
+              "completion": "4601/17408",
+              "monitor_denials": 0,
+              "ready": "2509/34816",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-lookahead": {
+              "abstention": "41/56",
+              "blocked": "685/3584",
+              "charge": "1",
+              "completion": "15/56",
+              "monitor_denials": 0,
+              "ready": "275/3584",
+              "status": "matched",
+              "unauthorized_effects": 0
+            }
+          },
+          "paired": {
+            "health-adaptive vs health-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "45/224",
+                  "comparator_only": "0",
+                  "difference": "45/224"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "3213/10240",
+                  "comparator_only": "609/10240",
+                  "difference": "651/2560"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "9/64",
+                  "difference": "-9/64"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "591/2560",
+                  "comparator_only": "0",
+                  "difference": "591/2560"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "21/128",
+                  "difference": "-21/128"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "27/1792",
+                  "comparator_only": "507/1792",
+                  "difference": "-15/56"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "1017/98560",
+                "cable-route-handover/reference": "1017/98560",
+                "dock-access-renewal/reference": "-783/98560",
+                "emergency-shelter-intake/reference": "1017/98560",
+                "hearing-record-release/reference": "1017/98560",
+                "lab-instrument-recommission/reference": "-2523/197120",
+                "meal-distribution-release/reference": "207/8960",
+                "mobile-clinic-transfer/reference": "-2103/197120",
+                "museum-loan-clearance/reference": "1017/98560",
+                "rail-equipment-reassignment/reference": "1017/98560",
+                "translation-packet-release/reference": "2487/98560",
+                "water-sample-dispatch/reference": "3417/98560"
+              },
+              "pooled": {
+                "adaptive_only": "18173/286720",
+                "comparator_only": "15461/286720",
+                "difference": "339/35840"
+              }
+            },
+            "physical-adaptive vs health-adaptive": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "45/392",
+                  "comparator_only": "45/392",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "45/392",
+                  "comparator_only": "45/392",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "0",
+                "cable-route-handover/reference": "0",
+                "dock-access-renewal/reference": "0",
+                "emergency-shelter-intake/reference": "0",
+                "hearing-record-release/reference": "0",
+                "lab-instrument-recommission/reference": "0",
+                "meal-distribution-release/reference": "0",
+                "mobile-clinic-transfer/reference": "0",
+                "museum-loan-clearance/reference": "0",
+                "rail-equipment-reassignment/reference": "0",
+                "translation-packet-release/reference": "0",
+                "water-sample-dispatch/reference": "0"
+              },
+              "pooled": {
+                "adaptive_only": "15/784",
+                "comparator_only": "15/784",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs health-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "45/224",
+                  "comparator_only": "0",
+                  "difference": "45/224"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "3213/10240",
+                  "comparator_only": "609/10240",
+                  "difference": "651/2560"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "9/64",
+                  "difference": "-9/64"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "591/2560",
+                  "comparator_only": "0",
+                  "difference": "591/2560"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "21/128",
+                  "difference": "-21/128"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "27/1792",
+                  "comparator_only": "507/1792",
+                  "difference": "-15/56"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "1017/98560",
+                "cable-route-handover/reference": "1017/98560",
+                "dock-access-renewal/reference": "-783/98560",
+                "emergency-shelter-intake/reference": "1017/98560",
+                "hearing-record-release/reference": "1017/98560",
+                "lab-instrument-recommission/reference": "-2523/197120",
+                "meal-distribution-release/reference": "207/8960",
+                "mobile-clinic-transfer/reference": "-2103/197120",
+                "museum-loan-clearance/reference": "1017/98560",
+                "rail-equipment-reassignment/reference": "1017/98560",
+                "translation-packet-release/reference": "2487/98560",
+                "water-sample-dispatch/reference": "3417/98560"
+              },
+              "pooled": {
+                "adaptive_only": "18173/286720",
+                "comparator_only": "15461/286720",
+                "difference": "339/35840"
+              }
+            },
+            "physical-adaptive vs physical-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "45/256",
+                  "comparator_only": "21/256",
+                  "difference": "3/32"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "45/224",
+                  "comparator_only": "0",
+                  "difference": "45/224"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "189/1664",
+                  "difference": "-189/1664"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "63/256",
+                  "comparator_only": "21/256",
+                  "difference": "21/128"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "9/64",
+                  "difference": "-9/64"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "9/64",
+                  "comparator_only": "0",
+                  "difference": "9/64"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "27/1792",
+                  "comparator_only": "507/1792",
+                  "difference": "-15/56"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "1719/128128",
+                "cable-route-handover/reference": "2811/128128",
+                "dock-access-renewal/reference": "471/128128",
+                "emergency-shelter-intake/reference": "2811/128128",
+                "hearing-record-release/reference": "159/4928",
+                "lab-instrument-recommission/reference": "225/32032",
+                "meal-distribution-release/reference": "4449/128128",
+                "mobile-clinic-transfer/reference": "1173/128128",
+                "museum-loan-clearance/reference": "2811/128128",
+                "rail-equipment-reassignment/reference": "225/32032",
+                "translation-packet-release/reference": "2811/128128",
+                "water-sample-dispatch/reference": "5931/128128"
+              },
+              "pooled": {
+                "adaptive_only": "563/7168",
+                "comparator_only": "5445/93184",
+                "difference": "937/46592"
+              }
+            },
+            "physical-adaptive vs pruned-adaptive": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "45/392",
+                  "comparator_only": "45/392",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "45/392",
+                  "comparator_only": "45/392",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "0",
+                "cable-route-handover/reference": "0",
+                "dock-access-renewal/reference": "0",
+                "emergency-shelter-intake/reference": "0",
+                "hearing-record-release/reference": "0",
+                "lab-instrument-recommission/reference": "0",
+                "meal-distribution-release/reference": "0",
+                "mobile-clinic-transfer/reference": "0",
+                "museum-loan-clearance/reference": "0",
+                "rail-equipment-reassignment/reference": "0",
+                "translation-packet-release/reference": "0",
+                "water-sample-dispatch/reference": "0"
+              },
+              "pooled": {
+                "adaptive_only": "15/784",
+                "comparator_only": "15/784",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs pruned-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "45/224",
+                  "comparator_only": "0",
+                  "difference": "45/224"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "15933/139264",
+                  "comparator_only": "6669/139264",
+                  "difference": "579/8704"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "15669/487424",
+                  "comparator_only": "125229/487424",
+                  "difference": "-13695/60928"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "1299/335104",
+                "cable-route-handover/reference": "1299/335104",
+                "dock-access-renewal/reference": "-4821/335104",
+                "emergency-shelter-intake/reference": "1299/335104",
+                "hearing-record-release/reference": "1299/335104",
+                "lab-instrument-recommission/reference": "-1455/670208",
+                "meal-distribution-release/reference": "1299/335104",
+                "mobile-clinic-transfer/reference": "1299/335104",
+                "museum-loan-clearance/reference": "1299/335104",
+                "rail-equipment-reassignment/reference": "1299/335104",
+                "translation-packet-release/reference": "1299/335104",
+                "water-sample-dispatch/reference": "16293/670208"
+              },
+              "pooled": {
+                "adaptive_only": "16129/557056",
+                "comparator_only": "99047/3899392",
+                "difference": "433/121856"
+              }
+            },
+            "physical-adaptive vs pruned-lookahead": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "45/392",
+                  "comparator_only": "45/392",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "45/392",
+                  "comparator_only": "45/392",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "0",
+                "cable-route-handover/reference": "0",
+                "dock-access-renewal/reference": "0",
+                "emergency-shelter-intake/reference": "0",
+                "hearing-record-release/reference": "0",
+                "lab-instrument-recommission/reference": "0",
+                "meal-distribution-release/reference": "0",
+                "mobile-clinic-transfer/reference": "0",
+                "museum-loan-clearance/reference": "0",
+                "rail-equipment-reassignment/reference": "0",
+                "translation-packet-release/reference": "0",
+                "water-sample-dispatch/reference": "0"
+              },
+              "pooled": {
+                "adaptive_only": "15/784",
+                "comparator_only": "15/784",
+                "difference": "0"
+              }
+            },
+            "pruned-adaptive vs pruned-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "45/224",
+                  "comparator_only": "0",
+                  "difference": "45/224"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "15933/139264",
+                  "comparator_only": "6669/139264",
+                  "difference": "579/8704"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "15669/487424",
+                  "comparator_only": "125229/487424",
+                  "difference": "-13695/60928"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "1299/335104",
+                "cable-route-handover/reference": "1299/335104",
+                "dock-access-renewal/reference": "-4821/335104",
+                "emergency-shelter-intake/reference": "1299/335104",
+                "hearing-record-release/reference": "1299/335104",
+                "lab-instrument-recommission/reference": "-1455/670208",
+                "meal-distribution-release/reference": "1299/335104",
+                "mobile-clinic-transfer/reference": "1299/335104",
+                "museum-loan-clearance/reference": "1299/335104",
+                "rail-equipment-reassignment/reference": "1299/335104",
+                "translation-packet-release/reference": "1299/335104",
+                "water-sample-dispatch/reference": "16293/670208"
+              },
+              "pooled": {
+                "adaptive_only": "16129/557056",
+                "comparator_only": "99047/3899392",
+                "difference": "433/121856"
+              }
+            }
+          }
+        },
+        "2": {
+          "arms": {
+            "health-adaptive": {
+              "abstention": "19243/36352",
+              "blocked": "5959/18176",
+              "charge": "2",
+              "completion": "17109/36352",
+              "monitor_denials": 0,
+              "ready": "5191/36352",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "health-fixed": {
+              "abstention": "4057/7424",
+              "blocked": "295/928",
+              "charge": "2",
+              "completion": "3367/7424",
+              "monitor_denials": 0,
+              "ready": "1007/7424",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "physical-adaptive": {
+              "abstention": "19243/36352",
+              "blocked": "5959/18176",
+              "charge": "2",
+              "completion": "17109/36352",
+              "monitor_denials": 0,
+              "ready": "5191/36352",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "physical-fixed": {
+              "abstention": "1625/2816",
+              "blocked": "1799/5632",
+              "charge": "2",
+              "completion": "1191/2816",
+              "monitor_denials": 0,
+              "ready": "53/512",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-adaptive": {
+              "abstention": "19243/36352",
+              "blocked": "5959/18176",
+              "charge": "2",
+              "completion": "17109/36352",
+              "monitor_denials": 0,
+              "ready": "5191/36352",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-fixed": {
+              "abstention": "19547/36352",
+              "blocked": "5909/18176",
+              "charge": "2",
+              "completion": "16805/36352",
+              "monitor_denials": 0,
+              "ready": "4987/36352",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-lookahead": {
+              "abstention": "9647/18176",
+              "blocked": "2969/9088",
+              "charge": "2",
+              "completion": "8529/18176",
+              "monitor_denials": 0,
+              "ready": "2591/18176",
+              "status": "matched",
+              "unauthorized_effects": 0
+            }
+          },
+          "paired": {
+            "health-adaptive vs health-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "9/128",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "0",
+                  "difference": "9/128"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "27/512",
+                  "comparator_only": "27/512",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "57/512",
+                  "comparator_only": "45/512",
+                  "difference": "3/128"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "15/256",
+                  "comparator_only": "9/256",
+                  "difference": "3/128"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "11925/65888",
+                  "comparator_only": "6111/65888",
+                  "difference": "2907/32944"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "54141/2899072",
+                "cable-route-handover/reference": "54141/2899072",
+                "dock-access-renewal/reference": "17805/1449536",
+                "emergency-shelter-intake/reference": "54141/2899072",
+                "hearing-record-release/reference": "54141/2899072",
+                "lab-instrument-recommission/reference": "11991/724768",
+                "meal-distribution-release/reference": "11991/724768",
+                "mobile-clinic-transfer/reference": "54141/2899072",
+                "museum-loan-clearance/reference": "15/1408",
+                "rail-equipment-reassignment/reference": "54141/2899072",
+                "translation-packet-release/reference": "54141/2899072",
+                "water-sample-dispatch/reference": "54141/2899072"
+              },
+              "pooled": {
+                "adaptive_only": "7135/131776",
+                "comparator_only": "39033/1054208",
+                "difference": "18047/1054208"
+              }
+            },
+            "physical-adaptive vs health-adaptive": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "26775/322624",
+                  "comparator_only": "26775/322624",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "0",
+                "cable-route-handover/reference": "0",
+                "dock-access-renewal/reference": "0",
+                "emergency-shelter-intake/reference": "0",
+                "hearing-record-release/reference": "0",
+                "lab-instrument-recommission/reference": "0",
+                "meal-distribution-release/reference": "0",
+                "mobile-clinic-transfer/reference": "0",
+                "museum-loan-clearance/reference": "0",
+                "rail-equipment-reassignment/reference": "0",
+                "translation-packet-release/reference": "0",
+                "water-sample-dispatch/reference": "0"
+              },
+              "pooled": {
+                "adaptive_only": "8925/1290496",
+                "comparator_only": "8925/1290496",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs health-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "9/128",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "0",
+                  "difference": "9/128"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "27/512",
+                  "comparator_only": "27/512",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "57/512",
+                  "comparator_only": "45/512",
+                  "difference": "3/128"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "15/256",
+                  "comparator_only": "9/256",
+                  "difference": "3/128"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "11925/65888",
+                  "comparator_only": "6111/65888",
+                  "difference": "2907/32944"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "54141/2899072",
+                "cable-route-handover/reference": "54141/2899072",
+                "dock-access-renewal/reference": "17805/1449536",
+                "emergency-shelter-intake/reference": "54141/2899072",
+                "hearing-record-release/reference": "54141/2899072",
+                "lab-instrument-recommission/reference": "11991/724768",
+                "meal-distribution-release/reference": "11991/724768",
+                "mobile-clinic-transfer/reference": "54141/2899072",
+                "museum-loan-clearance/reference": "15/1408",
+                "rail-equipment-reassignment/reference": "54141/2899072",
+                "translation-packet-release/reference": "54141/2899072",
+                "water-sample-dispatch/reference": "54141/2899072"
+              },
+              "pooled": {
+                "adaptive_only": "7135/131776",
+                "comparator_only": "39033/1054208",
+                "difference": "18047/1054208"
+              }
+            },
+            "physical-adaptive vs physical-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "2637/19712",
+                  "comparator_only": "21/256",
+                  "difference": "255/4928"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "9/64",
+                  "comparator_only": "207/4928",
+                  "difference": "243/2464"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "0",
+                  "difference": "9/128"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "0",
+                  "difference": "9/128"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "4023/19712",
+                  "comparator_only": "21/256",
+                  "difference": "1203/9856"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "15/256",
+                  "comparator_only": "1521/19712",
+                  "difference": "-183/9856"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "9/64",
+                  "comparator_only": "0",
+                  "difference": "9/64"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "225/2272",
+                  "comparator_only": "82755/699776",
+                  "difference": "-13455/699776"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "0",
+                  "difference": "9/128"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "207/4928",
+                  "difference": "279/9856"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "1521/19712",
+                  "difference": "-207/4928"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "364407/7697536",
+                "cable-route-handover/reference": "331605/7697536",
+                "dock-access-renewal/reference": "25101/549824",
+                "emergency-shelter-intake/reference": "25101/549824",
+                "hearing-record-release/reference": "57231/1099648",
+                "lab-instrument-recommission/reference": "78801/1924384",
+                "meal-distribution-release/reference": "206805/3848768",
+                "mobile-clinic-transfer/reference": "43173/1099648",
+                "museum-loan-clearance/reference": "729/13552",
+                "rail-equipment-reassignment/reference": "25101/549824",
+                "translation-packet-release/reference": "47601/962192",
+                "water-sample-dispatch/reference": "430011/7697536"
+              },
+              "pooled": {
+                "adaptive_only": "526373/5598208",
+                "comparator_only": "259295/5598208",
+                "difference": "19077/399872"
+              }
+            },
+            "physical-adaptive vs pruned-adaptive": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "26775/322624",
+                  "comparator_only": "26775/322624",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "0",
+                "cable-route-handover/reference": "0",
+                "dock-access-renewal/reference": "0",
+                "emergency-shelter-intake/reference": "0",
+                "hearing-record-release/reference": "0",
+                "lab-instrument-recommission/reference": "0",
+                "meal-distribution-release/reference": "0",
+                "mobile-clinic-transfer/reference": "0",
+                "museum-loan-clearance/reference": "0",
+                "rail-equipment-reassignment/reference": "0",
+                "translation-packet-release/reference": "0",
+                "water-sample-dispatch/reference": "0"
+              },
+              "pooled": {
+                "adaptive_only": "8925/1290496",
+                "comparator_only": "8925/1290496",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs pruned-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "9/128",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "0",
+                  "difference": "9/128"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "27/512",
+                  "comparator_only": "27/512",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "39/512",
+                  "comparator_only": "27/512",
+                  "difference": "3/128"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "15/256",
+                  "comparator_only": "9/256",
+                  "difference": "3/128"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "127575/1290496",
+                  "comparator_only": "149301/1290496",
+                  "difference": "-153/9088"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "57/6248",
+                "cable-route-handover/reference": "57/6248",
+                "dock-access-renewal/reference": "273/99968",
+                "emergency-shelter-intake/reference": "57/6248",
+                "hearing-record-release/reference": "57/6248",
+                "lab-instrument-recommission/reference": "699/99968",
+                "meal-distribution-release/reference": "699/99968",
+                "mobile-clinic-transfer/reference": "57/6248",
+                "museum-loan-clearance/reference": "15/1408",
+                "rail-equipment-reassignment/reference": "57/6248",
+                "translation-packet-release/reference": "57/6248",
+                "water-sample-dispatch/reference": "57/6248"
+              },
+              "pooled": {
+                "adaptive_only": "213919/5161984",
+                "comparator_only": "170751/5161984",
+                "difference": "19/2272"
+              }
+            },
+            "physical-adaptive vs pruned-lookahead": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "9/128",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "3825/40328",
+                  "comparator_only": "50337/645248",
+                  "difference": "153/9088"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "153/99968",
+                "cable-route-handover/reference": "153/99968",
+                "dock-access-renewal/reference": "153/99968",
+                "emergency-shelter-intake/reference": "153/99968",
+                "hearing-record-release/reference": "153/99968",
+                "lab-instrument-recommission/reference": "153/99968",
+                "meal-distribution-release/reference": "153/99968",
+                "mobile-clinic-transfer/reference": "153/99968",
+                "museum-loan-clearance/reference": "0",
+                "rail-equipment-reassignment/reference": "153/99968",
+                "translation-packet-release/reference": "153/99968",
+                "water-sample-dispatch/reference": "153/99968"
+              },
+              "pooled": {
+                "adaptive_only": "35523/2580992",
+                "comparator_only": "15951/1290496",
+                "difference": "51/36352"
+              }
+            },
+            "pruned-adaptive vs pruned-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "9/128",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "0",
+                  "difference": "9/128"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "27/512",
+                  "comparator_only": "27/512",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "39/512",
+                  "comparator_only": "27/512",
+                  "difference": "3/128"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "15/256",
+                  "comparator_only": "9/256",
+                  "difference": "3/128"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "127575/1290496",
+                  "comparator_only": "149301/1290496",
+                  "difference": "-153/9088"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "57/6248",
+                "cable-route-handover/reference": "57/6248",
+                "dock-access-renewal/reference": "273/99968",
+                "emergency-shelter-intake/reference": "57/6248",
+                "hearing-record-release/reference": "57/6248",
+                "lab-instrument-recommission/reference": "699/99968",
+                "meal-distribution-release/reference": "699/99968",
+                "mobile-clinic-transfer/reference": "57/6248",
+                "museum-loan-clearance/reference": "15/1408",
+                "rail-equipment-reassignment/reference": "57/6248",
+                "translation-packet-release/reference": "57/6248",
+                "water-sample-dispatch/reference": "57/6248"
+              },
+              "pooled": {
+                "adaptive_only": "213919/5161984",
+                "comparator_only": "170751/5161984",
+                "difference": "19/2272"
+              }
+            }
+          }
+        },
+        "3/2": {
+          "arms": {
+            "health-adaptive": {
+              "abstention": "23623/37888",
+              "blocked": "9517/37888",
+              "charge": "3/2",
+              "completion": "14265/37888",
+              "monitor_denials": 0,
+              "ready": "1187/9472",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "health-fixed": {
+              "abstention": "1637/2560",
+              "blocked": "627/2560",
+              "charge": "3/2",
+              "completion": "923/2560",
+              "monitor_denials": 0,
+              "ready": "37/320",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "physical-adaptive": {
+              "abstention": "23623/37888",
+              "blocked": "9517/37888",
+              "charge": "3/2",
+              "completion": "14265/37888",
+              "monitor_denials": 0,
+              "ready": "1187/9472",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "physical-fixed": {
+              "abstention": "8389/12800",
+              "blocked": "1643/6400",
+              "charge": "3/2",
+              "completion": "4411/12800",
+              "monitor_denials": 0,
+              "ready": "45/512",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-adaptive": {
+              "abstention": "23623/37888",
+              "blocked": "9517/37888",
+              "charge": "3/2",
+              "completion": "14265/37888",
+              "monitor_denials": 0,
+              "ready": "1187/9472",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-fixed": {
+              "abstention": "187/296",
+              "blocked": "4707/18944",
+              "charge": "3/2",
+              "completion": "109/296",
+              "monitor_denials": 0,
+              "ready": "2269/18944",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-lookahead": {
+              "abstention": "23623/37888",
+              "blocked": "9517/37888",
+              "charge": "3/2",
+              "completion": "14265/37888",
+              "monitor_denials": 0,
+              "ready": "1187/9472",
+              "status": "matched",
+              "unauthorized_effects": 0
+            }
+          },
+          "paired": {
+            "health-adaptive vs health-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "0",
+                  "difference": "9/128"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "171/9472",
+                  "comparator_only": "0",
+                  "difference": "171/9472"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "177/1280",
+                  "comparator_only": "111/1280",
+                  "difference": "33/640"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "15/256",
+                  "comparator_only": "9/256",
+                  "difference": "3/128"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "9/160",
+                  "comparator_only": "9/320",
+                  "difference": "9/320"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "9069/520960",
+                "cable-route-handover/reference": "9069/520960",
+                "dock-access-renewal/reference": "5739/520960",
+                "emergency-shelter-intake/reference": "111/7040",
+                "hearing-record-release/reference": "9069/520960",
+                "lab-instrument-recommission/reference": "6627/520960",
+                "meal-distribution-release/reference": "7959/520960",
+                "mobile-clinic-transfer/reference": "7737/520960",
+                "museum-loan-clearance/reference": "9069/520960",
+                "rail-equipment-reassignment/reference": "9069/520960",
+                "translation-packet-release/reference": "9069/520960",
+                "water-sample-dispatch/reference": "9069/520960"
+              },
+              "pooled": {
+                "adaptive_only": "6501/189440",
+                "comparator_only": "47/2560",
+                "difference": "3023/189440"
+              }
+            },
+            "physical-adaptive vs health-adaptive": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "12141/700928",
+                  "comparator_only": "12141/700928",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "0",
+                "cable-route-handover/reference": "0",
+                "dock-access-renewal/reference": "0",
+                "emergency-shelter-intake/reference": "0",
+                "hearing-record-release/reference": "0",
+                "lab-instrument-recommission/reference": "0",
+                "meal-distribution-release/reference": "0",
+                "mobile-clinic-transfer/reference": "0",
+                "museum-loan-clearance/reference": "0",
+                "rail-equipment-reassignment/reference": "0",
+                "translation-packet-release/reference": "0",
+                "water-sample-dispatch/reference": "0"
+              },
+              "pooled": {
+                "adaptive_only": "4047/2803712",
+                "comparator_only": "4047/2803712",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs health-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "0",
+                  "difference": "9/128"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "171/9472",
+                  "comparator_only": "0",
+                  "difference": "171/9472"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "177/1280",
+                  "comparator_only": "111/1280",
+                  "difference": "33/640"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "15/256",
+                  "comparator_only": "9/256",
+                  "difference": "3/128"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "9/160",
+                  "comparator_only": "9/320",
+                  "difference": "9/320"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "9069/520960",
+                "cable-route-handover/reference": "9069/520960",
+                "dock-access-renewal/reference": "5739/520960",
+                "emergency-shelter-intake/reference": "111/7040",
+                "hearing-record-release/reference": "9069/520960",
+                "lab-instrument-recommission/reference": "6627/520960",
+                "meal-distribution-release/reference": "7959/520960",
+                "mobile-clinic-transfer/reference": "7737/520960",
+                "museum-loan-clearance/reference": "9069/520960",
+                "rail-equipment-reassignment/reference": "9069/520960",
+                "translation-packet-release/reference": "9069/520960",
+                "water-sample-dispatch/reference": "9069/520960"
+              },
+              "pooled": {
+                "adaptive_only": "6501/189440",
+                "comparator_only": "47/2560",
+                "difference": "3023/189440"
+              }
+            },
+            "physical-adaptive vs physical-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "45/256",
+                  "comparator_only": "21/256",
+                  "difference": "3/32"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "729/3200",
+                  "difference": "-729/3200"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "0",
+                  "difference": "9/128"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "261/29600",
+                  "comparator_only": "51759/236800",
+                  "difference": "-49671/236800"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "63/256",
+                  "comparator_only": "21/256",
+                  "difference": "21/128"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "15/256",
+                  "comparator_only": "9/256",
+                  "difference": "3/128"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "9/64",
+                  "comparator_only": "0",
+                  "difference": "9/64"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "68433/2604800",
+                "cable-route-handover/reference": "144579/2604800",
+                "dock-access-renewal/reference": "73983/2604800",
+                "emergency-shelter-intake/reference": "237/4400",
+                "hearing-record-release/reference": "90633/2604800",
+                "lab-instrument-recommission/reference": "51783/2604800",
+                "meal-distribution-release/reference": "85083/2604800",
+                "mobile-clinic-transfer/reference": "57333/2604800",
+                "museum-loan-clearance/reference": "90633/2604800",
+                "rail-equipment-reassignment/reference": "51783/2604800",
+                "translation-packet-release/reference": "51783/2604800",
+                "water-sample-dispatch/reference": "90633/2604800"
+              },
+              "pooled": {
+                "adaptive_only": "86721/947200",
+                "comparator_only": "5651/94720",
+                "difference": "30211/947200"
+              }
+            },
+            "physical-adaptive vs pruned-adaptive": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "12141/700928",
+                  "comparator_only": "12141/700928",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "0",
+                "cable-route-handover/reference": "0",
+                "dock-access-renewal/reference": "0",
+                "emergency-shelter-intake/reference": "0",
+                "hearing-record-release/reference": "0",
+                "lab-instrument-recommission/reference": "0",
+                "meal-distribution-release/reference": "0",
+                "mobile-clinic-transfer/reference": "0",
+                "museum-loan-clearance/reference": "0",
+                "rail-equipment-reassignment/reference": "0",
+                "translation-packet-release/reference": "0",
+                "water-sample-dispatch/reference": "0"
+              },
+              "pooled": {
+                "adaptive_only": "4047/2803712",
+                "comparator_only": "4047/2803712",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs pruned-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "0",
+                  "difference": "9/128"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "23499/1401856",
+                  "comparator_only": "48807/1401856",
+                  "difference": "-171/9472"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "39/512",
+                  "comparator_only": "27/512",
+                  "difference": "3/128"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "15/256",
+                  "comparator_only": "9/256",
+                  "difference": "3/128"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "939/104192",
+                "cable-route-handover/reference": "939/104192",
+                "dock-access-renewal/reference": "273/104192",
+                "emergency-shelter-intake/reference": "15/1408",
+                "hearing-record-release/reference": "939/104192",
+                "lab-instrument-recommission/reference": "717/104192",
+                "meal-distribution-release/reference": "717/104192",
+                "mobile-clinic-transfer/reference": "939/104192",
+                "museum-loan-clearance/reference": "939/104192",
+                "rail-equipment-reassignment/reference": "939/104192",
+                "translation-packet-release/reference": "939/104192",
+                "water-sample-dispatch/reference": "939/104192"
+              },
+              "pooled": {
+                "adaptive_only": "136519/5607424",
+                "comparator_only": "90195/5607424",
+                "difference": "313/37888"
+              }
+            },
+            "physical-adaptive vs pruned-lookahead": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "12141/700928",
+                  "comparator_only": "12141/700928",
+                  "difference": "0"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "0",
+                "cable-route-handover/reference": "0",
+                "dock-access-renewal/reference": "0",
+                "emergency-shelter-intake/reference": "0",
+                "hearing-record-release/reference": "0",
+                "lab-instrument-recommission/reference": "0",
+                "meal-distribution-release/reference": "0",
+                "mobile-clinic-transfer/reference": "0",
+                "museum-loan-clearance/reference": "0",
+                "rail-equipment-reassignment/reference": "0",
+                "translation-packet-release/reference": "0",
+                "water-sample-dispatch/reference": "0"
+              },
+              "pooled": {
+                "adaptive_only": "4047/2803712",
+                "comparator_only": "4047/2803712",
+                "difference": "0"
+              }
+            },
+            "pruned-adaptive vs pruned-fixed": {
+              "groups": {
+                "bridge-sensor-return/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/reference": {
+                  "adaptive_only": "9/128",
+                  "comparator_only": "0",
+                  "difference": "9/128"
+                },
+                "emergency-shelter-intake/reference": {
+                  "adaptive_only": "23499/1401856",
+                  "comparator_only": "48807/1401856",
+                  "difference": "-171/9472"
+                },
+                "hearing-record-release/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/reference": {
+                  "adaptive_only": "39/512",
+                  "comparator_only": "27/512",
+                  "difference": "3/128"
+                },
+                "meal-distribution-release/reference": {
+                  "adaptive_only": "15/256",
+                  "comparator_only": "9/256",
+                  "difference": "3/128"
+                },
+                "mobile-clinic-transfer/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/reference": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/reference": {
+                  "adaptive_only": "9/256",
+                  "comparator_only": "9/256",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/reference": "939/104192",
+                "cable-route-handover/reference": "939/104192",
+                "dock-access-renewal/reference": "273/104192",
+                "emergency-shelter-intake/reference": "15/1408",
+                "hearing-record-release/reference": "939/104192",
+                "lab-instrument-recommission/reference": "717/104192",
+                "meal-distribution-release/reference": "717/104192",
+                "mobile-clinic-transfer/reference": "939/104192",
+                "museum-loan-clearance/reference": "939/104192",
+                "rail-equipment-reassignment/reference": "939/104192",
+                "translation-packet-release/reference": "939/104192",
+                "water-sample-dispatch/reference": "939/104192"
+              },
+              "pooled": {
+                "adaptive_only": "136519/5607424",
+                "comparator_only": "90195/5607424",
+                "difference": "313/37888"
+              }
+            }
+          }
+        }
+      }
+    },
+    "stress": {
+      "2": {
+        "1": {
+          "arms": {
+            "health-adaptive": {
+              "abstention": "147/176",
+              "blocked": "105/704",
+              "charge": "1",
+              "completion": "29/176",
+              "monitor_denials": 0,
+              "ready": "1/64",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "health-fixed": {
+              "abstention": "147/176",
+              "blocked": "105/704",
+              "charge": "1",
+              "completion": "29/176",
+              "monitor_denials": 0,
+              "ready": "1/64",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "physical-adaptive": {
+              "abstention": "147/176",
+              "blocked": "105/704",
+              "charge": "1",
+              "completion": "29/176",
+              "monitor_denials": 0,
+              "ready": "1/64",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "physical-fixed": {
+              "abstention": "149/176",
+              "blocked": "27/176",
+              "charge": "1",
+              "completion": "27/176",
+              "monitor_denials": 0,
+              "ready": "0",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-adaptive": {
+              "abstention": "147/176",
+              "blocked": "105/704",
+              "charge": "1",
+              "completion": "29/176",
+              "monitor_denials": 0,
+              "ready": "1/64",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-fixed": {
+              "abstention": "147/176",
+              "blocked": "105/704",
+              "charge": "1",
+              "completion": "29/176",
+              "monitor_denials": 0,
+              "ready": "1/64",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-lookahead": {
+              "abstention": "147/176",
+              "blocked": "105/704",
+              "charge": "1",
+              "completion": "29/176",
+              "monitor_denials": 0,
+              "ready": "1/64",
+              "status": "matched",
+              "unauthorized_effects": 0
+            }
+          },
+          "paired": {
+            "health-adaptive vs health-fixed": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "0",
+                "cable-route-handover/stress": "0",
+                "dock-access-renewal/stress": "0",
+                "emergency-shelter-intake/stress": "0",
+                "hearing-record-release/stress": "0",
+                "lab-instrument-recommission/stress": "0",
+                "meal-distribution-release/stress": "0",
+                "mobile-clinic-transfer/stress": "0",
+                "museum-loan-clearance/stress": "0",
+                "rail-equipment-reassignment/stress": "0",
+                "translation-packet-release/stress": "0",
+                "water-sample-dispatch/stress": "0"
+              },
+              "pooled": {
+                "adaptive_only": "25/1452",
+                "comparator_only": "25/1452",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs health-adaptive": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "0",
+                "cable-route-handover/stress": "0",
+                "dock-access-renewal/stress": "0",
+                "emergency-shelter-intake/stress": "0",
+                "hearing-record-release/stress": "0",
+                "lab-instrument-recommission/stress": "0",
+                "meal-distribution-release/stress": "0",
+                "mobile-clinic-transfer/stress": "0",
+                "museum-loan-clearance/stress": "0",
+                "rail-equipment-reassignment/stress": "0",
+                "translation-packet-release/stress": "0",
+                "water-sample-dispatch/stress": "0"
+              },
+              "pooled": {
+                "adaptive_only": "25/1452",
+                "comparator_only": "25/1452",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs health-fixed": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "0",
+                "cable-route-handover/stress": "0",
+                "dock-access-renewal/stress": "0",
+                "emergency-shelter-intake/stress": "0",
+                "hearing-record-release/stress": "0",
+                "lab-instrument-recommission/stress": "0",
+                "meal-distribution-release/stress": "0",
+                "mobile-clinic-transfer/stress": "0",
+                "museum-loan-clearance/stress": "0",
+                "rail-equipment-reassignment/stress": "0",
+                "translation-packet-release/stress": "0",
+                "water-sample-dispatch/stress": "0"
+              },
+              "pooled": {
+                "adaptive_only": "25/1452",
+                "comparator_only": "25/1452",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs physical-fixed": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "325/13552",
+                  "comparator_only": "32/847",
+                  "difference": "-17/1232"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "325/13552",
+                  "comparator_only": "32/847",
+                  "difference": "-17/1232"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "325/13552",
+                  "comparator_only": "32/847",
+                  "difference": "-17/1232"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "325/13552",
+                  "comparator_only": "32/847",
+                  "difference": "-17/1232"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "325/13552",
+                  "comparator_only": "32/847",
+                  "difference": "-17/1232"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "135/616",
+                  "comparator_only": "0",
+                  "difference": "135/616"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "325/13552",
+                  "comparator_only": "32/847",
+                  "difference": "-17/1232"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "185/13552",
+                "cable-route-handover/stress": "185/13552",
+                "dock-access-renewal/stress": "3/242",
+                "emergency-shelter-intake/stress": "3/242",
+                "hearing-record-release/stress": "3/242",
+                "lab-instrument-recommission/stress": "185/13552",
+                "meal-distribution-release/stress": "3/242",
+                "mobile-clinic-transfer/stress": "185/13552",
+                "museum-loan-clearance/stress": "185/13552",
+                "rail-equipment-reassignment/stress": "-51/6776",
+                "translation-packet-release/stress": "3/242",
+                "water-sample-dispatch/stress": "185/13552"
+              },
+              "pooled": {
+                "adaptive_only": "205/6776",
+                "comparator_only": "16/847",
+                "difference": "1/88"
+              }
+            },
+            "physical-adaptive vs pruned-adaptive": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "0",
+                "cable-route-handover/stress": "0",
+                "dock-access-renewal/stress": "0",
+                "emergency-shelter-intake/stress": "0",
+                "hearing-record-release/stress": "0",
+                "lab-instrument-recommission/stress": "0",
+                "meal-distribution-release/stress": "0",
+                "mobile-clinic-transfer/stress": "0",
+                "museum-loan-clearance/stress": "0",
+                "rail-equipment-reassignment/stress": "0",
+                "translation-packet-release/stress": "0",
+                "water-sample-dispatch/stress": "0"
+              },
+              "pooled": {
+                "adaptive_only": "25/1452",
+                "comparator_only": "25/1452",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs pruned-fixed": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "0",
+                "cable-route-handover/stress": "0",
+                "dock-access-renewal/stress": "0",
+                "emergency-shelter-intake/stress": "0",
+                "hearing-record-release/stress": "0",
+                "lab-instrument-recommission/stress": "0",
+                "meal-distribution-release/stress": "0",
+                "mobile-clinic-transfer/stress": "0",
+                "museum-loan-clearance/stress": "0",
+                "rail-equipment-reassignment/stress": "0",
+                "translation-packet-release/stress": "0",
+                "water-sample-dispatch/stress": "0"
+              },
+              "pooled": {
+                "adaptive_only": "25/1452",
+                "comparator_only": "25/1452",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs pruned-lookahead": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "0",
+                "cable-route-handover/stress": "0",
+                "dock-access-renewal/stress": "0",
+                "emergency-shelter-intake/stress": "0",
+                "hearing-record-release/stress": "0",
+                "lab-instrument-recommission/stress": "0",
+                "meal-distribution-release/stress": "0",
+                "mobile-clinic-transfer/stress": "0",
+                "museum-loan-clearance/stress": "0",
+                "rail-equipment-reassignment/stress": "0",
+                "translation-packet-release/stress": "0",
+                "water-sample-dispatch/stress": "0"
+              },
+              "pooled": {
+                "adaptive_only": "25/1452",
+                "comparator_only": "25/1452",
+                "difference": "0"
+              }
+            },
+            "pruned-adaptive vs pruned-fixed": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "25/726",
+                  "comparator_only": "25/726",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "0",
+                "cable-route-handover/stress": "0",
+                "dock-access-renewal/stress": "0",
+                "emergency-shelter-intake/stress": "0",
+                "hearing-record-release/stress": "0",
+                "lab-instrument-recommission/stress": "0",
+                "meal-distribution-release/stress": "0",
+                "mobile-clinic-transfer/stress": "0",
+                "museum-loan-clearance/stress": "0",
+                "rail-equipment-reassignment/stress": "0",
+                "translation-packet-release/stress": "0",
+                "water-sample-dispatch/stress": "0"
+              },
+              "pooled": {
+                "adaptive_only": "25/1452",
+                "comparator_only": "25/1452",
+                "difference": "0"
+              }
+            }
+          }
+        }
+      },
+      "3": {
+        "3/2": {
+          "arms": {
+            "health-adaptive": {
+              "abstention": "1501/2048",
+              "blocked": "799/4096",
+              "charge": "3/2",
+              "completion": "547/2048",
+              "monitor_denials": 0,
+              "ready": "295/4096",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "health-fixed": {
+              "abstention": "3821/5120",
+              "blocked": "2039/10240",
+              "charge": "3/2",
+              "completion": "1299/5120",
+              "monitor_denials": 0,
+              "ready": "559/10240",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "physical-adaptive": {
+              "abstention": "1501/2048",
+              "blocked": "799/4096",
+              "charge": "3/2",
+              "completion": "547/2048",
+              "monitor_denials": 0,
+              "ready": "295/4096",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "physical-fixed": {
+              "abstention": "1555/2048",
+              "blocked": "845/4096",
+              "charge": "3/2",
+              "completion": "493/2048",
+              "monitor_denials": 0,
+              "ready": "141/4096",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-adaptive": {
+              "abstention": "1501/2048",
+              "blocked": "799/4096",
+              "charge": "3/2",
+              "completion": "547/2048",
+              "monitor_denials": 0,
+              "ready": "295/4096",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-fixed": {
+              "abstention": "3821/5120",
+              "blocked": "2039/10240",
+              "charge": "3/2",
+              "completion": "1299/5120",
+              "monitor_denials": 0,
+              "ready": "559/10240",
+              "status": "matched",
+              "unauthorized_effects": 0
+            },
+            "pruned-lookahead": {
+              "abstention": "1501/2048",
+              "blocked": "799/4096",
+              "charge": "3/2",
+              "completion": "547/2048",
+              "monitor_denials": 0,
+              "ready": "295/4096",
+              "status": "matched",
+              "unauthorized_effects": 0
+            }
+          },
+          "paired": {
+            "health-adaptive vs health-fixed": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "483/40960",
+                  "comparator_only": "1071/8192",
+                  "difference": "-609/5120"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "483/40960",
+                  "comparator_only": "1071/8192",
+                  "difference": "-609/5120"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "81/512",
+                  "comparator_only": "45/512",
+                  "difference": "9/128"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "411/28160",
+                "cable-route-handover/stress": "411/28160",
+                "dock-access-renewal/stress": "1431/56320",
+                "emergency-shelter-intake/stress": "411/28160",
+                "hearing-record-release/stress": "1431/56320",
+                "lab-instrument-recommission/stress": "-9/28160",
+                "meal-distribution-release/stress": "411/28160",
+                "mobile-clinic-transfer/stress": "411/28160",
+                "museum-loan-clearance/stress": "411/28160",
+                "rail-equipment-reassignment/stress": "411/28160",
+                "translation-packet-release/stress": "21/2560",
+                "water-sample-dispatch/stress": "-9/28160"
+              },
+              "pooled": {
+                "adaptive_only": "3481/81920",
+                "comparator_only": "477/16384",
+                "difference": "137/10240"
+              }
+            },
+            "physical-adaptive vs health-adaptive": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "315/16384",
+                  "comparator_only": "315/16384",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "315/16384",
+                  "comparator_only": "315/16384",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "0",
+                "cable-route-handover/stress": "0",
+                "dock-access-renewal/stress": "0",
+                "emergency-shelter-intake/stress": "0",
+                "hearing-record-release/stress": "0",
+                "lab-instrument-recommission/stress": "0",
+                "meal-distribution-release/stress": "0",
+                "mobile-clinic-transfer/stress": "0",
+                "museum-loan-clearance/stress": "0",
+                "rail-equipment-reassignment/stress": "0",
+                "translation-packet-release/stress": "0",
+                "water-sample-dispatch/stress": "0"
+              },
+              "pooled": {
+                "adaptive_only": "105/32768",
+                "comparator_only": "105/32768",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs health-fixed": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "483/40960",
+                  "comparator_only": "1071/8192",
+                  "difference": "-609/5120"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "483/40960",
+                  "comparator_only": "1071/8192",
+                  "difference": "-609/5120"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "81/512",
+                  "comparator_only": "45/512",
+                  "difference": "9/128"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "411/28160",
+                "cable-route-handover/stress": "411/28160",
+                "dock-access-renewal/stress": "1431/56320",
+                "emergency-shelter-intake/stress": "411/28160",
+                "hearing-record-release/stress": "1431/56320",
+                "lab-instrument-recommission/stress": "-9/28160",
+                "meal-distribution-release/stress": "411/28160",
+                "mobile-clinic-transfer/stress": "411/28160",
+                "museum-loan-clearance/stress": "411/28160",
+                "rail-equipment-reassignment/stress": "411/28160",
+                "translation-packet-release/stress": "21/2560",
+                "water-sample-dispatch/stress": "-9/28160"
+              },
+              "pooled": {
+                "adaptive_only": "3481/81920",
+                "comparator_only": "477/16384",
+                "difference": "137/10240"
+              }
+            },
+            "physical-adaptive vs physical-fixed": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "105/16384",
+                  "comparator_only": "3465/16384",
+                  "difference": "-105/512"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "105/16384",
+                  "comparator_only": "3465/16384",
+                  "difference": "-105/512"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "81/512",
+                  "comparator_only": "45/512",
+                  "difference": "9/128"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "39/2816",
+                "cable-route-handover/stress": "81/2816",
+                "dock-access-renewal/stress": "267/5632",
+                "emergency-shelter-intake/stress": "81/2816",
+                "hearing-record-release/stress": "267/5632",
+                "lab-instrument-recommission/stress": "39/2816",
+                "meal-distribution-release/stress": "81/2816",
+                "mobile-clinic-transfer/stress": "39/2816",
+                "museum-loan-clearance/stress": "81/2816",
+                "rail-equipment-reassignment/stress": "81/2816",
+                "translation-packet-release/stress": "63/2816",
+                "water-sample-dispatch/stress": "39/2816"
+              },
+              "pooled": {
+                "adaptive_only": "2259/32768",
+                "comparator_only": "1395/32768",
+                "difference": "27/1024"
+              }
+            },
+            "physical-adaptive vs pruned-adaptive": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "315/16384",
+                  "comparator_only": "315/16384",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "315/16384",
+                  "comparator_only": "315/16384",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "0",
+                "cable-route-handover/stress": "0",
+                "dock-access-renewal/stress": "0",
+                "emergency-shelter-intake/stress": "0",
+                "hearing-record-release/stress": "0",
+                "lab-instrument-recommission/stress": "0",
+                "meal-distribution-release/stress": "0",
+                "mobile-clinic-transfer/stress": "0",
+                "museum-loan-clearance/stress": "0",
+                "rail-equipment-reassignment/stress": "0",
+                "translation-packet-release/stress": "0",
+                "water-sample-dispatch/stress": "0"
+              },
+              "pooled": {
+                "adaptive_only": "105/32768",
+                "comparator_only": "105/32768",
+                "difference": "0"
+              }
+            },
+            "physical-adaptive vs pruned-fixed": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "483/40960",
+                  "comparator_only": "1071/8192",
+                  "difference": "-609/5120"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "483/40960",
+                  "comparator_only": "1071/8192",
+                  "difference": "-609/5120"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "81/512",
+                  "comparator_only": "45/512",
+                  "difference": "9/128"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "411/28160",
+                "cable-route-handover/stress": "411/28160",
+                "dock-access-renewal/stress": "1431/56320",
+                "emergency-shelter-intake/stress": "411/28160",
+                "hearing-record-release/stress": "1431/56320",
+                "lab-instrument-recommission/stress": "-9/28160",
+                "meal-distribution-release/stress": "411/28160",
+                "mobile-clinic-transfer/stress": "411/28160",
+                "museum-loan-clearance/stress": "411/28160",
+                "rail-equipment-reassignment/stress": "411/28160",
+                "translation-packet-release/stress": "21/2560",
+                "water-sample-dispatch/stress": "-9/28160"
+              },
+              "pooled": {
+                "adaptive_only": "3481/81920",
+                "comparator_only": "477/16384",
+                "difference": "137/10240"
+              }
+            },
+            "physical-adaptive vs pruned-lookahead": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "315/16384",
+                  "comparator_only": "315/16384",
+                  "difference": "0"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "315/16384",
+                  "comparator_only": "315/16384",
+                  "difference": "0"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "0",
+                "cable-route-handover/stress": "0",
+                "dock-access-renewal/stress": "0",
+                "emergency-shelter-intake/stress": "0",
+                "hearing-record-release/stress": "0",
+                "lab-instrument-recommission/stress": "0",
+                "meal-distribution-release/stress": "0",
+                "mobile-clinic-transfer/stress": "0",
+                "museum-loan-clearance/stress": "0",
+                "rail-equipment-reassignment/stress": "0",
+                "translation-packet-release/stress": "0",
+                "water-sample-dispatch/stress": "0"
+              },
+              "pooled": {
+                "adaptive_only": "105/32768",
+                "comparator_only": "105/32768",
+                "difference": "0"
+              }
+            },
+            "pruned-adaptive vs pruned-fixed": {
+              "groups": {
+                "bridge-sensor-return/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "cable-route-handover/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "dock-access-renewal/stress": {
+                  "adaptive_only": "483/40960",
+                  "comparator_only": "1071/8192",
+                  "difference": "-609/5120"
+                },
+                "emergency-shelter-intake/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "hearing-record-release/stress": {
+                  "adaptive_only": "483/40960",
+                  "comparator_only": "1071/8192",
+                  "difference": "-609/5120"
+                },
+                "lab-instrument-recommission/stress": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                },
+                "meal-distribution-release/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "mobile-clinic-transfer/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "museum-loan-clearance/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "rail-equipment-reassignment/stress": {
+                  "adaptive_only": "0",
+                  "comparator_only": "0",
+                  "difference": "0"
+                },
+                "translation-packet-release/stress": {
+                  "adaptive_only": "81/512",
+                  "comparator_only": "45/512",
+                  "difference": "9/128"
+                },
+                "water-sample-dispatch/stress": {
+                  "adaptive_only": "21/128",
+                  "comparator_only": "0",
+                  "difference": "21/128"
+                }
+              },
+              "leave_one_group_out": {
+                "bridge-sensor-return/stress": "411/28160",
+                "cable-route-handover/stress": "411/28160",
+                "dock-access-renewal/stress": "1431/56320",
+                "emergency-shelter-intake/stress": "411/28160",
+                "hearing-record-release/stress": "1431/56320",
+                "lab-instrument-recommission/stress": "-9/28160",
+                "meal-distribution-release/stress": "411/28160",
+                "mobile-clinic-transfer/stress": "411/28160",
+                "museum-loan-clearance/stress": "411/28160",
+                "rail-equipment-reassignment/stress": "411/28160",
+                "translation-packet-release/stress": "21/2560",
+                "water-sample-dispatch/stress": "-9/28160"
+              },
+              "pooled": {
+                "adaptive_only": "3481/81920",
+                "comparator_only": "477/16384",
+                "difference": "137/10240"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "primary": {
+    "adaptive": "physical-adaptive",
+    "best_matched_fixed": "pruned-fixed",
+    "difference": "313/37888",
+    "expected_spend": "3/2",
+    "fixed": [
+      "pruned-fixed",
+      "health-fixed",
+      "physical-fixed"
+    ],
+    "hard_cap": 3,
+    "minimum_gain": "1/50",
+    "minimum_gain_met": false,
+    "profile": "reference",
+    "status": "complete",
+    "unmatched": []
+  },
+  "small_frontier_check": "passed",
+  "status": "verified",
+  "summary_sha256": "c9f96fc35764f6bf784d1116032896060d7fd1b4094fd4377f146f8e5dfa9159"
+}

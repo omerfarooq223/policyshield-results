@@ -9,14 +9,20 @@ PolicyShield studies when adaptive evidence acquisition improves workflow status
 | Frozen 12-group evaluation, primary comparison | 2 | 31.64% | 31.64% | 1.427 / 1.427 |
 | Frozen 12-group evaluation, secondary comparison | 3 | 48.05% | 45.90% | 2.134 / 2.145 |
 | Expanded text extraction v1, eight development groups | 2 | 26.81% | 24.61% | 1.547 / 1.375 |
+| Released-panel matched-spending reanalysis | 3 | 39.82% | 38.77% | 1.5 / 1.5 |
+| Prospective matched-spending confirmation, 12 fresh groups | 3 | 37.65% | 36.82% | 1.5 / 1.5 |
 
 In the frozen evaluation, both policies tied at the primary cap. Each completed some worlds the other missed, with a probability of 1/128 in each direction. The 2.15-percentage-point gain at cap three is secondary. In the earlier 24-case development panel, reoptimizing the fixed order with relevance pruning removed the original 3.125-point gap at cap three.
 
 In the expanded text development run, Qwen2.5 32B correctly extracted 704/704 values and Qwen2.5 7B got 698/704 with six nulls. Both matched the structured control at reference cap two. The adaptive gain came from blocked-status releases and cost an extra 11/64 unit per case. The 704 requests contained 250 distinct prompt texts, and a template parser scored 704/704. The revised text benchmark is pending live execution.
 
+The confirmation reached exactly 1.5 expected charged units in all seven arms. Exact adaptive querying led the strongest fixed order, with relevance pruning, by 0.83 percentage points. The gain fell below the prespecified two-point threshold. One-decision lookahead tied exact adaptation at that spend. The independent replay audited 258,048 component paths across both source profiles. These are finite-panel results.
+
 ## Review and reproduce
 
 - [Methodology](docs/methodology.md) defines the controller comparison, the unit of analysis, and the evidence boundaries.
 - [Exact matched comparisons](results/matched-comparisons.csv) gives completion, charge, and paired differences across profiles and caps. See [result files](results/) for group-level summaries and the rule census.
-- [Replay bundles](reproduction/README.md) provides six versioned archives with the released fixtures, recorded outputs, and replay code.
+- [Matched-spending reanalysis](results/matched-spending-reanalysis.json) contains exact frontiers and mixture results for the released groups.
+- [Matched-spending confirmation](results/matched-spending-confirmation.json) contains the prespecified decision, exact outcomes, and paired group comparisons for the fresh groups.
+- [Replay bundles](reproduction/README.md) provides eight archives with the released fixtures, recorded outputs, and offline replay code.
 - [Reviewer brief](docs/reviewer-brief.md) gives questions an instructor or research reviewer can use to evaluate the methodology and contribution.
