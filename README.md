@@ -2,6 +2,10 @@
 
 PolicyShield studies when adaptive evidence acquisition improves workflow status certification under a hard lookup budget. This repository contains verified synthetic evaluations, saved model replies, and offline replay materials.
 
+## Reproducibility release v1.3.0
+
+The [v1.3.0 release](https://github.com/omerfarooq223/policyshield-results/releases/tag/v1.3.0) contains Online Resources 1–19. The [results index](reproduction/v1.3.0/RESULT_VERSIONS.md) maps the studies to their exact artifacts and replay entry points. The value-level ranking test classified 192 sampled rules at cap five with fair facts, establishing 45 ties and 147 strict adaptive gains. The six public-rule slices tied across exact adaptive, exhaustive fixed and first-decision lookahead at the primary cap.
+
 ## Key results
 
 | Study | Lookup cap | Adaptive completion | Fixed completion | Mean charge, adaptive / fixed |
@@ -14,9 +18,9 @@ PolicyShield studies when adaptive evidence acquisition improves workflow status
 
 In the frozen evaluation, both policies tied at the primary cap. Each completed some worlds the other missed, with a probability of 1/128 in each direction. The 2.15-percentage-point gain at cap three is secondary. In the earlier 24-case development panel, reoptimizing the fixed order with relevance pruning removed the original 3.125-point gap at cap three.
 
-In the expanded text development run, Qwen2.5 32B correctly extracted 704/704 values and Qwen2.5 7B got 698/704 with six nulls. Both matched the structured control at reference cap two. The adaptive gain came from blocked-status releases and cost an extra 11/64 unit per case. The 704 requests contained 250 distinct prompt texts, and a template parser scored 704/704. The revised text benchmark is pending live execution.
+In the expanded text development run, Qwen2.5 32B correctly extracted 704/704 values and Qwen2.5 7B got 698/704 with six nulls. Both matched the structured control at reference cap two. The adaptive gain came from blocked-status releases and cost an extra 11/64 unit per case. The 704 requests contained 250 distinct prompt texts, and a template parser scored 704/704. The later varied-note and fresh-workflow studies expand this comparison.
 
-The confirmation reached exactly 1.5 expected charged units in all seven arms. Exact adaptive querying led the strongest fixed order, with relevance pruning, by 0.83 percentage points. The gain fell below the prespecified two-point threshold. One-decision lookahead tied exact adaptation at that spend. The independent replay audited 258,048 component paths across both source profiles. These are finite-panel results.
+The confirmation reached exactly 1.5 expected charged units in all seven arms. Exact adaptive querying led the strongest fixed order, with relevance pruning, by 0.83 percentage points. The prespecified practical-gain benchmark was two percentage points. One-decision lookahead tied exact adaptation at that spend. The independent replay audited 258,048 component paths across both source profiles. These are finite-panel results.
 
 In the varied-note development run, Qwen2.5 32B, Qwen2.5 7B and the literal parser matched 616, 558 and 528 of 704 extraction labels, respectively. At reference cap two, 7B certified more workflows than 32B under both exact policies. With 32B, adaptive querying completed 16.41% versus 15.23% for the pruned fixed order, gaining 1.17 percentage points at an additional 79/512 expected charged units per case. The offline audit checked 165,888 paths and 25,546 authorized mock releases, with zero unauthorized effects. The results describe the eight development groups.
 
